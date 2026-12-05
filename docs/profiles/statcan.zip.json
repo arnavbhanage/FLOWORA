@@ -1,0 +1,105 @@
+{
+  "path": "data/raw/rent/statcan.zip",
+  "bytes": 128839,
+  "sha256": "0f2d46318e248732d37ac68923322ed14e4e085937880b4f1c0b9f9c0e8f3719",
+  "tables": {
+    "46100092.csv": {
+      "rows": 9646,
+      "columns": 16,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "REF_DATE": {
+          "type": "text or mixed",
+          "missing": 0,
+          "range": [
+            "2019-01",
+            "2026-04"
+          ]
+        },
+        "GEO": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "DGUID": {
+          "type": "text or mixed",
+          "missing": 150
+        },
+        "Rental unit type": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Estimates": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "UOM": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "UOM_ID": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "SCALAR_FACTOR": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SCALAR_ID": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "VECTOR": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "COORDINATE": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "VALUE": {
+          "type": "numeric",
+          "missing": 2192
+        },
+        "STATUS": {
+          "type": "text or mixed",
+          "missing": 6790
+        },
+        "SYMBOL": {
+          "type": "empty",
+          "missing": 9646
+        },
+        "TERMINATED": {
+          "type": "empty",
+          "missing": 9646
+        },
+        "DECIMALS": {
+          "type": "numeric",
+          "missing": 0
+        }
+      }
+    },
+    "46100092_MetaData.csv": {
+      "role": "multi-section codebook",
+      "physical_csv_records": 90,
+      "max_fields": 11
+    }
+  },
+  "cities": {
+    "Vancouver": [
+      [
+        "Vancouver, Census metropolitan area (CMA)"
+      ],
+      "2019-01",
+      "2026-04",
+      270
+    ],
+    "Toronto": [
+      [
+        "Toronto, Census metropolitan area (CMA)"
+      ],
+      "2019-01",
+      "2026-04",
+      270
+    ]
+  }
+}

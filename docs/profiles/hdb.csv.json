@@ -1,0 +1,43 @@
+{
+  "path": "data/raw/rent/hdb.csv",
+  "bytes": 10737616,
+  "sha256": "e7c0e152488ee7248b0581ba76776c73bac9e7144d922e16c305f33106a70577",
+  "tables": {
+    "data": {
+      "rows": 218650,
+      "columns": 6,
+      "duplicate_full_row_excess": 1742,
+      "fields": {
+        "rent_approval_date": {
+          "type": "text or mixed",
+          "missing": 0,
+          "range": [
+            "2021-01",
+            "2026-11"
+          ]
+        },
+        "town": {
+          "type": "text or mixed",
+          "missing": 0,
+          "distinct": 27
+        },
+        "block": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "street_name": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "flat_type": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "monthly_rent": {
+          "type": "numeric",
+          "missing": 0
+        }
+      }
+    }
+  }
+}

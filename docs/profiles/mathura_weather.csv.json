@@ -1,0 +1,38 @@
+{
+  "path": "data/raw/electricity/mathura_weather.csv",
+  "bytes": 28549,
+  "sha256": "0974cdcc0baf1d8bdf39df5a5574e1d8c9b672e667af67a6420cbe9e5d85e65a",
+  "tables": {
+    "data": {
+      "rows": 915,
+      "columns": 5,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "time": {
+          "type": "text or mixed",
+          "missing": 0,
+          "range": [
+            "2019-05-01",
+            "2021-10-31"
+          ]
+        },
+        "temperature_2m_mean (°C)": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "temperature_2m_min (°C)": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "temperature_2m_max (°C)": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "precipitation_sum (mm)": {
+          "type": "numeric",
+          "missing": 0
+        }
+      }
+    }
+  }
+}

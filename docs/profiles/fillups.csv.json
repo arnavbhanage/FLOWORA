@@ -1,0 +1,46 @@
+{
+  "path": "data/raw/fuel/fillups.csv",
+  "bytes": 9990,
+  "sha256": "5d4fd0ba1fdd74938287e07159ac19c0e7cd525b6ac4e7f8e792b554ce0ccce9",
+  "tables": {
+    "data": {
+      "rows": 205,
+      "columns": 7,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "Date": {
+          "type": "text or mixed",
+          "missing": 0,
+          "range": [
+            "1996-10-20",
+            "1999-01-27"
+          ]
+        },
+        "Lag1Date": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "NumDaysBetw": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "TotalMiles": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "NumGallons": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "MilesLastFill": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "AveMilesGal": {
+          "type": "numeric",
+          "missing": 0
+        }
+      }
+    }
+  }
+}

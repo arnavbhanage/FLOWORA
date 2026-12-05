@@ -1,0 +1,68 @@
+{
+  "path": "data/raw/groceries/transactions.rds",
+  "bytes": 12775661,
+  "sha256": "1fa0700033f1e5d9bb6b09e2be063d8d68474d346e95c50f2833e09d083e0007",
+  "tables": {
+    "transactions": {
+      "rows": 1469307,
+      "columns": 11,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "household_id": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 2469
+        },
+        "store_id": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "basket_id": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 155848
+        },
+        "product_id": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "quantity": {
+          "type": "float64",
+          "missing": 0
+        },
+        "sales_value": {
+          "type": "float64",
+          "missing": 0
+        },
+        "retail_disc": {
+          "type": "float64",
+          "missing": 0
+        },
+        "coupon_disc": {
+          "type": "float64",
+          "missing": 0
+        },
+        "coupon_match_disc": {
+          "type": "float64",
+          "missing": 0
+        },
+        "week": {
+          "type": "int32",
+          "missing": 0,
+          "range": [
+            "1",
+            "53"
+          ]
+        },
+        "transaction_timestamp": {
+          "type": "datetime64[ns]",
+          "missing": 0,
+          "range": [
+            "2017-01-01 11:53:26",
+            "2018-01-01 04:01:20"
+          ]
+        }
+      }
+    }
+  }
+}

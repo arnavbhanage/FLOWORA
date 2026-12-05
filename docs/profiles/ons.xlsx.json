@@ -1,0 +1,232 @@
+{
+  "path": "data/raw/rent/ons.xlsx",
+  "bytes": 18876307,
+  "sha256": "a91da1d822b13a6b7fffffaa058cb2d9e16ad4996d982fd43444beb0a6656e72",
+  "tables": {
+    "Cover sheet": {
+      "role": "documentation or empty sheet",
+      "nonempty_rows": 23,
+      "occupied_columns": 1
+    },
+    "Contents": {
+      "role": "documentation or empty sheet",
+      "nonempty_rows": 4,
+      "occupied_columns": 2
+    },
+    "Notes": {
+      "role": "documentation or empty sheet",
+      "nonempty_rows": 11,
+      "occupied_columns": 2
+    },
+    "Table 1": {
+      "rows": 50694,
+      "columns": 40,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "Time period": {
+          "type": "datetime64[ns]",
+          "missing": 0,
+          "range": [
+            "2015-01-01 00:00:00",
+            "2026-10-01 00:00:00"
+          ]
+        },
+        "Area code": {
+          "type": "text or mixed",
+          "missing": 1136,
+          "distinct": 349
+        },
+        "Area name": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Region or country name": {
+          "type": "text or mixed",
+          "missing": 2130
+        },
+        "Index": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "Monthly change": {
+          "type": "numeric",
+          "missing": 375
+        },
+        "Annual change": {
+          "type": "numeric",
+          "missing": 4302
+        },
+        "Rental price": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "Index one bed": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "Monthly change one bed": {
+          "type": "numeric",
+          "missing": 375
+        },
+        "Annual change one bed": {
+          "type": "numeric",
+          "missing": 4302
+        },
+        "Rental price one bed": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "Index two bed": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "Monthly change two bed": {
+          "type": "numeric",
+          "missing": 375
+        },
+        "Annual change two bed": {
+          "type": "numeric",
+          "missing": 4302
+        },
+        "Rental price two bed": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "Index three bed": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "Monthly change three bed": {
+          "type": "numeric",
+          "missing": 375
+        },
+        "Annual change three bed": {
+          "type": "numeric",
+          "missing": 4302
+        },
+        "Rental price three bed": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "Index four or more bed": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "Monthly change four or more bed": {
+          "type": "numeric",
+          "missing": 375
+        },
+        "Annual change four or more bed": {
+          "type": "numeric",
+          "missing": 4302
+        },
+        "Rental price four or more bed": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "Index detached": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "Monthly change detached": {
+          "type": "numeric",
+          "missing": 375
+        },
+        "Annual change detached": {
+          "type": "numeric",
+          "missing": 4302
+        },
+        "Rental price detached": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "Index semidetached": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "Monthly change semidetached": {
+          "type": "numeric",
+          "missing": 375
+        },
+        "Annual change semidetached": {
+          "type": "numeric",
+          "missing": 4302
+        },
+        "Rental price semidetached": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "Index terraced": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "Monthly change terraced": {
+          "type": "numeric",
+          "missing": 375
+        },
+        "Annual change terraced": {
+          "type": "numeric",
+          "missing": 4302
+        },
+        "Rental price terraced": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "Index flat maisonette": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "Monthly change flat maisonette": {
+          "type": "numeric",
+          "missing": 375
+        },
+        "Annual change flat maisonette": {
+          "type": "numeric",
+          "missing": 4302
+        },
+        "Rental price flat maisonette": {
+          "type": "numeric",
+          "missing": 18
+        }
+      }
+    }
+  },
+  "cities": {
+    "London": [
+      "E12000007",
+      "2015-01-01 00:00:00",
+      "2026-10-01 00:00:00",
+      142
+    ],
+    "Manchester": [
+      "E08000003",
+      "2015-01-01 00:00:00",
+      "2026-10-01 00:00:00",
+      142
+    ],
+    "Coventry": [
+      "E08000026",
+      "2015-01-01 00:00:00",
+      "2026-10-01 00:00:00",
+      142
+    ],
+    "Birmingham": [
+      "E08000025",
+      "2015-01-01 00:00:00",
+      "2026-10-01 00:00:00",
+      142
+    ],
+    "Lothian": [
+      "S33000011",
+      "2015-01-01 00:00:00",
+      "2026-10-01 00:00:00",
+      142
+    ],
+    "Greater Glasgow": [
+      "S33000009",
+      "2015-01-01 00:00:00",
+      "2026-10-01 00:00:00",
+      142
+    ]
+  }
+}

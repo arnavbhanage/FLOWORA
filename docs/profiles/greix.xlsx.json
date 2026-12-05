@@ -1,0 +1,83 @@
+{
+  "path": "data/raw/rent/greix.xlsx",
+  "bytes": 1266537,
+  "sha256": "d19d7d04d346d265b6f73a518736754852994511d49d54084ce24b6ec675feb1",
+  "tables": {
+    "Sheet1": {
+      "rows": 19438,
+      "columns": 12,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "Year": {
+          "type": "int64",
+          "missing": 0,
+          "range": [
+            "2012",
+            "2026"
+          ]
+        },
+        "Quarter": {
+          "type": "numeric",
+          "missing": 1148
+        },
+        "Month": {
+          "type": "numeric",
+          "missing": 5986
+        },
+        "City": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Index": {
+          "type": "float64",
+          "missing": 0
+        },
+        "AVG_PRICE_SQM": {
+          "type": "numeric",
+          "missing": 438
+        },
+        "MED_PRICE_SQM": {
+          "type": "numeric",
+          "missing": 438
+        },
+        "P75_PRICE_SQM": {
+          "type": "numeric",
+          "missing": 438
+        },
+        "P25_PRICE_SQM": {
+          "type": "numeric",
+          "missing": 438
+        },
+        "Inflation_adjusted": {
+          "type": "int64",
+          "missing": 0
+        },
+        "TOM_4Q": {
+          "type": "numeric",
+          "missing": 15182
+        },
+        "Closed_one_week_4Q": {
+          "type": "numeric",
+          "missing": 15182
+        }
+      }
+    }
+  },
+  "cities": {
+    "Berlin": [
+      "2012-01-01",
+      "2026-09-01",
+      177
+    ],
+    "Frankfurt am Main": [
+      "2012-01-01",
+      "2026-09-01",
+      177
+    ],
+    "München": [
+      "2012-01-01",
+      "2026-09-01",
+      177
+    ]
+  }
+}

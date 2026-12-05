@@ -1,0 +1,142 @@
+{
+  "path": "data/raw/rent/hk_rents.csv",
+  "bytes": 29424,
+  "sha256": "4e52b961d5e431875386602fac1f71a4d59c7b82f302758ec2a3a126ad1f2fcd",
+  "tables": {
+    "data": {
+      "rows": 334,
+      "columns": 31,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "Month": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Class A Hong Kong": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "Class A Hong Kong - Remarks": {
+          "type": "text or mixed",
+          "missing": 331
+        },
+        "Class A Kowloon": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "Class A Kowloon - Remarks": {
+          "type": "text or mixed",
+          "missing": 331
+        },
+        "Class A New Territories": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "Class A New Territories - Remarks": {
+          "type": "text or mixed",
+          "missing": 331
+        },
+        "Class B Hong Kong": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "Class B Hong Kong - Remarks": {
+          "type": "text or mixed",
+          "missing": 331
+        },
+        "Class B Kowloon": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "Class B Kowloon - Remarks": {
+          "type": "text or mixed",
+          "missing": 331
+        },
+        "Class B New Territories": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "Class B New Territories - Remarks": {
+          "type": "text or mixed",
+          "missing": 331
+        },
+        "Class C Hong Kong": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "Class C Hong Kong - Remarks": {
+          "type": "text or mixed",
+          "missing": 325
+        },
+        "Class C Kowloon": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "Class C Kowloon - Remarks": {
+          "type": "text or mixed",
+          "missing": 321
+        },
+        "Class C New Territories": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "Class C New Territories - Remarks": {
+          "type": "text or mixed",
+          "missing": 325
+        },
+        "Class D Hong Kong": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "Class D Hong Kong - Remarks": {
+          "type": "text or mixed",
+          "missing": 321
+        },
+        "Class D Kowloon": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "Class D Kowloon - Remarks": {
+          "type": "text or mixed",
+          "missing": 293
+        },
+        "Class D New Territories": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "Class D New Territories - Remarks": {
+          "type": "text or mixed",
+          "missing": 317
+        },
+        "Class E Hong Kong": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "Class E Hong Kong - Remarks": {
+          "type": "text or mixed",
+          "missing": 322
+        },
+        "Class E Kowloon": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Class E Kowloon - Remarks": {
+          "type": "text or mixed",
+          "missing": 7
+        },
+        "Class E New Territories": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Class E New Territories - Remarks": {
+          "type": "text or mixed",
+          "missing": 188
+        }
+      }
+    }
+  },
+  "months": [
+    "01-1999",
+    "10-2026"
+  ]
+}

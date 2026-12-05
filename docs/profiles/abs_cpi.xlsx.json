@@ -1,0 +1,4356 @@
+{
+  "path": "data/raw/rent/abs_cpi.xlsx",
+  "bytes": 657092,
+  "sha256": "b6365e303979c7c7ac55d7b74047d1cc7293a60d4b4cfda138264b636876eb5b",
+  "tables": {
+    "Index": {
+      "role": "series directory",
+      "sheet_rows": 1069,
+      "sheet_columns": 13
+    },
+    "Data1": {
+      "rows": 110,
+      "columns": 251,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "time": {
+          "type": "datetime64[ns]",
+          "missing": 0,
+          "range": [
+            "2017-09-01 00:00:00",
+            "2026-10-01 00:00:00"
+          ]
+        },
+        "A130397375X (column 2)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392957J (column 3)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394343A (column 4)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398033T (column 5)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394448W (column 6)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399331J (column 7)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399352V (column 8)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393055R (column 9)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394462T (column 10)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391473V (column 11)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396863T (column 12)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398096A (column 13)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390577V (column 14)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396898T (column 15)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399226F (column 16)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396807X (column 17)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395603C (column 18)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398026V (column 19)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398687C (column 20)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398701L (column 21)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130389961R (column 22)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396450V (column 23)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398152J (column 24)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399422R (column 25)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399688X (column 26)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391004C (column 27)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391347F (column 28)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398180T (column 29)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390220C (column 30)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391970J (column 31)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397620T (column 32)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397956W (column 33)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399401C (column 34)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390605T (column 35)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396695T (column 36)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391802W (column 37)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397101R (column 38)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399590A (column 39)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395897W (column 40)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394420V (column 41)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394721X (column 42)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392964F (column 43)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398967W (column 44)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398460K (column 45)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395995A (column 46)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394847F (column 47)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391746R (column 48)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390661K (column 49)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393293W (column 50)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390682W (column 51)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394854C (column 52)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392257V (column 53)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390710V (column 54)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394280C (column 55)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392586J (column 56)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130390458C (column 57)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130394154R (column 58)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392278F (column 59)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392838T (column 60)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394581J (column 61)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398488L (column 62)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390472X (column 63)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391053X (column 64)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390724J (column 65)": {
+          "type": "float64",
+          "missing": 49
+        },
+        "A130396282V (column 66)": {
+          "type": "float64",
+          "missing": 49
+        },
+        "A130392999F (column 67)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394133C (column 68)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398215F (column 69)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397809W (column 70)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391501T (column 71)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394119J (column 72)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393643K (column 73)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399499L (column 74)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393797A (column 75)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396191L (column 76)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398236T (column 77)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398530F (column 78)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394623V (column 79)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392173K (column 80)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398544V (column 81)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396037R (column 82)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392558X (column 83)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390955T (column 84)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392565W (column 85)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391270V (column 86)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394161L (column 87)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393503J (column 88)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399625R (column 89)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399030C (column 90)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398383T (column 91)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390934F (column 92)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391683T (column 93)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399275A (column 94)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393370R (column 95)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390857L (column 96)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397059W (column 97)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398355J (column 98)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395862W (column 99)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396772K (column 100)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392124R (column 101)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391277K (column 102)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391781W (column 103)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390815R (column 104)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130398278R (column 105)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393825X (column 106)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399065C (column 107)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394770V (column 108)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390290K (column 109)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391599A (column 110)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399800L (column 111)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392873X (column 112)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398019W (column 113)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397199X (column 114)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394791F (column 115)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392523X (column 116)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397353K (column 117)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394966W (column 118)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398257C (column 119)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392040F (column 120)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391137J (column 121)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394980T (column 122)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396219C (column 123)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393559V (column 124)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393853J (column 125)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393860F (column 126)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395176W (column 127)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398932W (column 128)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392621C (column 129)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392628V (column 130)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391620J (column 131)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394231J (column 132)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396170A (column 133)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396086K (column 134)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399170F (column 135)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396709V (column 136)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398040R (column 137)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394455V (column 138)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391886T (column 139)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391900A (column 140)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390430A (column 141)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396842F (column 142)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397767K (column 143)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391914R (column 144)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399380C (column 145)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399387V (column 146)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398124X (column 147)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399233C (column 148)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396814W (column 149)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393174F (column 150)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391858J (column 151)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396156F (column 152)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130389940C (column 153)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398708C (column 154)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396457K (column 155)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391956L (column 156)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394518T (column 157)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397234V (column 158)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397248J (column 159)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391354C (column 160)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396940K (column 161)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396471F (column 162)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399436C (column 163)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396268X (column 164)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394371K (column 165)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398131W (column 166)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398138L (column 167)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390409J (column 168)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397991C (column 169)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395911F (column 170)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399597T (column 171)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398369W (column 172)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391816K (column 173)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395925V (column 174)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396660T (column 175)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396478W (column 176)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393594A (column 177)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396002R (column 178)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391011A (column 179)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395512W (column 180)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391984W (column 181)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399457R (column 182)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396975K (column 183)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391025R (column 184)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392264T (column 185)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391998K (column 186)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392985T (column 187)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397627J (column 188)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130390465A (column 189)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130391529V (column 190)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397297C (column 191)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398995F (column 192)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396989X (column 193)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398495K (column 194)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391767A (column 195)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394875R (column 196)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395785C (column 197)": {
+          "type": "float64",
+          "missing": 49
+        },
+        "A130396289K (column 198)": {
+          "type": "float64",
+          "missing": 49
+        },
+        "A130393006V (column 199)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390276R (column 200)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390752T (column 201)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391522C (column 202)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392810R (column 203)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390269T (column 204)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397311L (column 205)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393307X (column 206)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396184R (column 207)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395106R (column 208)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394616W (column 209)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397318C (column 210)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397017X (column 211)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398411R (column 212)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392299T (column 213)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394931W (column 214)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395190T (column 215)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392187X (column 216)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390066T (column 217)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397522L (column 218)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391557C (column 219)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398404T (column 220)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398390R (column 221)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399037V (column 222)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397122A (column 223)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394742K (column 224)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390402T (column 225)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395554V (column 226)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390829C (column 227)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390864K (column 228)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399562T (column 229)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392096T (column 230)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390843X (column 231)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396779A (column 232)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394700L (column 233)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391284J (column 234)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393104X (column 235)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399541F (column 236)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130394651C (column 237)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397543X (column 238)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394217L (column 239)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397178L (column 240)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396555R (column 241)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394182X (column 242)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398572C (column 243)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391606L (column 244)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390514K (column 245)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398432A (column 246)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390976C (column 247)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390017W (column 248)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398593R (column 249)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392327R (column 250)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398264A (column 251)": {
+          "type": "float64",
+          "missing": 0
+        }
+      }
+    },
+    "Data2": {
+      "rows": 110,
+      "columns": 251,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "time": {
+          "type": "datetime64[ns]",
+          "missing": 0,
+          "range": [
+            "2017-09-01 00:00:00",
+            "2026-10-01 00:00:00"
+          ]
+        },
+        "A130392047W (column 2)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396072W (column 3)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398628C (column 4)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393846K (column 5)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390990X (column 6)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397578X (column 7)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391319W (column 8)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393874V (column 9)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396422K (column 10)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396317J (column 11)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393958C (column 12)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396604X (column 13)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395428F (column 14)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396177T (column 15)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397382W (column 16)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390353J (column 17)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399240A (column 18)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395631L (column 19)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398047F (column 20)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399338X (column 21)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393230L (column 22)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394357R (column 23)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399366J (column 24)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398946K (column 25)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395666L (column 26)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398103L (column 27)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394476F (column 28)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390584T (column 29)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395498L (column 30)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399289R (column 31)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393181C (column 32)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391865F (column 33)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392418W (column 34)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392432T (column 35)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397480A (column 36)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396464J (column 37)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398159X (column 38)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394525R (column 39)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395974R (column 40)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395981L (column 41)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393923C (column 42)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399450X (column 43)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392782T (column 44)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398173V (column 45)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393937T (column 46)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391732A (column 47)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394497T (column 48)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395715W (column 49)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399212T (column 50)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397998V (column 51)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395918W (column 52)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398376V (column 53)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399569J (column 54)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395582C (column 55)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390906W (column 56)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399177W (column 57)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390241R (column 58)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395988C (column 59)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397276T (column 60)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396009F (column 61)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394378A (column 62)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390668A (column 63)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390675X (column 64)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390689L (column 65)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399744F (column 66)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391039C (column 67)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392005X (column 68)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395484X (column 69)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398799W (column 70)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130399254R (column 71)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130396520R (column 72)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391074K (column 73)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399002V (column 74)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390717K (column 75)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394896A (column 76)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393083X (column 77)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393629R (column 78)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396996W (column 79)": {
+          "type": "float64",
+          "missing": 49
+        },
+        "A130395225F (column 80)": {
+          "type": "float64",
+          "missing": 49
+        },
+        "A130396681C (column 81)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395386V (column 82)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397003K (column 83)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394147T (column 84)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390255C (column 85)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392817F (column 86)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392292A (column 87)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394609X (column 88)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391235L (column 89)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393818A (column 90)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397010J (column 91)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397325A (column 92)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393328K (column 93)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390948V (column 94)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392306C (column 95)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398558J (column 96)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393895F (column 97)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393538J (column 98)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390073R (column 99)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395127A (column 100)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399016J (column 101)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392166L (column 102)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399632L (column 103)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391571X (column 104)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399611A (column 105)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399646A (column 106)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397942J (column 107)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395561T (column 108)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399555V (column 109)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390871J (column 110)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395848A (column 111)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393398T (column 112)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392082C (column 113)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391795K (column 114)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395883J (column 115)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396205R (column 116)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395533J (column 117)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397045J (column 118)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130393363T (column 119)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396212L (column 120)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392894K (column 121)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394777K (column 122)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396562L (column 123)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392859C (column 124)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398579V (column 125)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399058F (column 126)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393153V (column 127)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394784J (column 128)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399667L (column 129)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397557L (column 130)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392313A (column 131)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396051K (column 132)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398271X (column 133)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398250L (column 134)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398621L (column 135)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394987J (column 136)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391298W (column 137)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390997R (column 138)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391305J (column 139)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390038J (column 140)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397585W (column 141)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390171V (column 142)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398813F (column 143)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398834T (column 144)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396611W (column 145)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397879C (column 146)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397501A (column 147)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395001V (column 148)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395470K (column 149)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394350X (column 150)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391879V (column 151)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395638C (column 152)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399345W (column 153)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396828K (column 154)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391718F (column 155)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394469J (column 156)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396436X (column 157)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396870R (column 158)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396877F (column 159)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395680J (column 160)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399394T (column 161)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394329F (column 162)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394427K (column 163)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396821V (column 164)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393188V (column 165)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392425V (column 166)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392439J (column 167)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130389968F (column 168)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395351V (column 169)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396905C (column 170)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390626C (column 171)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392208X (column 172)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392222V (column 173)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396247L (column 174)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395736J (column 175)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398960F (column 176)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394532L (column 177)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398785J (column 178)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397963V (column 179)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394504C (column 180)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399415T (column 181)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393020R (column 182)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393132J (column 183)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390899K (column 184)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397094C (column 185)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399576F (column 186)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395589V (column 187)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394728R (column 188)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392971C (column 189)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391494F (column 190)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394833T (column 191)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397283R (column 192)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392243F (column 193)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393076A (column 194)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394560W (column 195)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398187J (column 196)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398194F (column 197)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391032L (column 198)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391046A (column 199)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395757V (column 200)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394287V (column 201)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398806J (column 202)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130399261L (column 203)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130392824C (column 204)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392285C (column 205)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397837F (column 206)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395771R (column 207)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391088X (column 208)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391774X (column 209)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394882L (column 210)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395792A (column 211)": {
+          "type": "float64",
+          "missing": 49
+        },
+        "A130396296J (column 212)": {
+          "type": "float64",
+          "missing": 49
+        },
+        "A130394294T (column 213)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391515F (column 214)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395799T (column 215)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396513T (column 216)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397781F (column 217)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394126F (column 218)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398509L (column 219)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398229V (column 220)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393804L (column 221)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391256X (column 222)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392026K (column 223)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394910K (column 224)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390794R (column 225)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394756X (column 226)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397332X (column 227)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399793A (column 228)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393902T (column 229)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390962R (column 230)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397599K (column 231)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392495A (column 232)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396541A (column 233)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394749A (column 234)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399639C (column 235)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392852L (column 236)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394735L (column 237)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393489X (column 238)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397949X (column 239)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396744A (column 240)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394672R (column 241)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393384C (column 242)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394679F (column 243)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392103C (column 244)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398327X (column 245)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396786X (column 246)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392131L (column 247)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392502L (column 248)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395540F (column 249)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395820X (column 250)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130395827R (column 251)": {
+          "type": "float64",
+          "missing": 79
+        }
+      }
+    },
+    "Data3": {
+      "rows": 110,
+      "columns": 251,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "time": {
+          "type": "datetime64[ns]",
+          "missing": 0,
+          "range": [
+            "2017-09-01 00:00:00",
+            "2026-10-01 00:00:00"
+          ]
+        },
+        "A130392516A (column 2)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399072A (column 3)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395960A (column 4)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399044T (column 5)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394189R (column 6)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394945K (column 7)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394203X (column 8)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393160T (column 9)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397206K (column 10)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397220F (column 11)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395141W (column 12)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394959X (column 13)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396058A (column 14)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392068J (column 15)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390801A (column 16)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393699W (column 17)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394994F (column 18)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395155K (column 19)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393566T (column 20)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396233X (column 21)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390045F (column 22)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393881T (column 23)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392754J (column 24)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398820C (column 25)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391368T (column 26)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399107R (column 27)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399093L (column 28)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397508T (column 29)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393713F (column 30)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394273F (column 31)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390423C (column 32)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394441F (column 33)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399317L (column 34)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395652X (column 35)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393237C (column 36)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393062L (column 37)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398075R (column 38)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395330J (column 39)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398082L (column 40)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390570C (column 41)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396891A (column 42)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390591R (column 43)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394336C (column 44)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390521J (column 45)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390528X (column 46)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399303X (column 47)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391214A (column 48)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130389947V (column 49)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392460A (column 50)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398953J (column 51)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394511A (column 52)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396933L (column 53)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399695W (column 54)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399702J (column 55)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392572V (column 56)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394553X (column 57)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395358K (column 58)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391977X (column 59)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390080L (column 60)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396723R (column 61)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395708X (column 62)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393258R (column 63)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399219J (column 64)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390500W (column 65)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397108F (column 66)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393419T (column 67)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399583C (column 68)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393139X (column 69)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390913V (column 70)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392978V (column 71)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392796F (column 72)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394840R (column 73)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392229K (column 74)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399723V (column 75)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391753L (column 76)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393272K (column 77)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394567L (column 78)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390696K (column 79)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399751C (column 80)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398474X (column 81)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396982J (column 82)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396674F (column 83)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392593F (column 84)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130395526K (column 85)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130396527F (column 86)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391081J (column 87)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392845R (column 88)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398201T (column 89)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398502W (column 90)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394399L (column 91)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393636L (column 92)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392019L (column 93)": {
+          "type": "float64",
+          "missing": 49
+        },
+        "A130392607J (column 94)": {
+          "type": "float64",
+          "missing": 49
+        },
+        "A130390388J (column 95)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394140A (column 96)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395806C (column 97)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397816V (column 98)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396485V (column 99)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391508J (column 100)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393650J (column 101)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393314W (column 102)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391242K (column 103)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398722X (column 104)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393321V (column 105)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398537W (column 106)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398243R (column 107)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393524V (column 108)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393671V (column 109)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398565F (column 110)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391326V (column 111)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397157A (column 112)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397606W (column 113)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130389982A (column 114)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395407V (column 115)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393510F (column 116)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392152X (column 117)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394168C (column 118)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399618T (column 119)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392159R (column 120)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399205V (column 121)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396751X (column 122)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398306L (column 123)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392089V (column 124)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398313K (column 125)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394693A (column 126)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393377F (column 127)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395568J (column 128)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390878X (column 129)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392509C (column 130)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393111W (column 131)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390822L (column 132)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130398285L (column 133)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395134X (column 134)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394224K (column 135)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399653X (column 136)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391578R (column 137)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399051R (column 138)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391123V (column 139)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396576A (column 140)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396793W (column 141)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398439T (column 142)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397227W (column 143)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398743K (column 144)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398600A (column 145)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398607T (column 146)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394630T (column 147)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393335J (column 148)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393706J (column 149)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391144F (column 150)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398750J (column 151)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399674K (column 152)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390031T (column 153)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398771V (column 154)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392544K (column 155)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390178K (column 156)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391361A (column 157)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391375R (column 158)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396618L (column 159)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396583X (column 160)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393790K (column 161)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392355X (column 162)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390360F (column 163)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395505X (column 164)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399310W (column 165)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395645A (column 166)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395659R (column 167)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399359K (column 168)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396716T (column 169)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396849W (column 170)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390206J (column 171)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398089C (column 172)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398110K (column 173)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395687X (column 174)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391935A (column 175)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396702C (column 176)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394434J (column 177)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391851T (column 178)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395617T (column 179)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398694A (column 180)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392453C (column 181)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392467T (column 182)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390213F (column 183)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396912A (column 184)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390633A (column 185)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394812F (column 186)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397255F (column 187)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393930A (column 188)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393265L (column 189)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390234T (column 190)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394539C (column 191)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392579K (column 192)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390444R (column 193)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399408V (column 194)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395722V (column 195)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395491W (column 196)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391809L (column 197)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394714A (column 198)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393426R (column 199)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397087F (column 200)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393146W (column 201)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393461W (column 202)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396667J (column 203)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395365J (column 204)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393601L (column 205)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392236J (column 206)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399730T (column 207)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395519L (column 208)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393286X (column 209)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393300J (column 210)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399471K (column 211)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394861A (column 212)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393622X (column 213)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399485X (column 214)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399191T (column 215)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396275W (column 216)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130394385X (column 217)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130392831A (column 218)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396030X (column 219)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391543R (column 220)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395778F (column 221)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397304R (column 222)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393097L (column 223)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399765T (column 224)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390738W (column 225)": {
+          "type": "float64",
+          "missing": 49
+        },
+        "A130396303V (column 226)": {
+          "type": "float64",
+          "missing": 49
+        },
+        "A130394301C (column 227)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397802F (column 228)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394602J (column 229)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397830R (column 230)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394112T (column 231)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397788W (column 232)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393657X (column 233)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390766F (column 234)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130389975C (column 235)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395113L (column 236)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390787T (column 237)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391109X (column 238)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399527K (column 239)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392180J (column 240)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393678K (column 241)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394938L (column 242)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393909J (column 243)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397164X (column 244)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391340R (column 245)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396198C (column 246)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396548T (column 247)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397136R (column 248)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395939J (column 249)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395414T (column 250)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397129T (column 251)": {
+          "type": "float64",
+          "missing": 79
+        }
+      }
+    },
+    "Data4": {
+      "rows": 110,
+      "columns": 251,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "time": {
+          "type": "datetime64[ns]",
+          "missing": 0,
+          "range": [
+            "2017-09-01 00:00:00",
+            "2026-10-01 00:00:00"
+          ]
+        },
+        "A130395953C (column 2)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394308V (column 3)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399282X (column 4)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395841K (column 5)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397073T (column 6)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395855X (column 7)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393405C (column 8)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398334W (column 9)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390493K (column 10)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395890F (column 11)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390003J (column 12)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399268C (column 13)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394637J (column 14)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130394658V (column 15)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397550W (column 16)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395421R (column 17)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399660W (column 18)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391585L (column 19)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397872L (column 20)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398586T (column 21)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394210W (column 22)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393167J (column 23)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397213J (column 24)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390983A (column 25)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393839L (column 26)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399814A (column 27)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396065X (column 28)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397038K (column 29)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392061T (column 30)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394973V (column 31)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399828R (column 32)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397571J (column 33)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393580L (column 34)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398764W (column 35)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395169X (column 36)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392551J (column 37)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391459X (column 38)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393951L (column 39)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398841R (column 40)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397886A (column 41)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396590W (column 42)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392481L (column 43)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395008K (column 44)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390367W (column 45)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393048T (column 46)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393209V (column 47)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398054C (column 48)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391893R (column 49)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398068T (column 50)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391725C (column 51)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396856V (column 52)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396443W (column 53)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390563F (column 54)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396884C (column 55)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394483C (column 56)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395701J (column 57)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393041A (column 58)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399296L (column 59)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395610A (column 60)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391872C (column 61)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391221X (column 62)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130389954T (column 63)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397494R (column 64)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394098J (column 65)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396919T (column 66)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399429F (column 67)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397241T (column 68)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398453L (column 69)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397613V (column 70)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390654L (column 71)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392789J (column 72)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399443A (column 73)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398792F (column 74)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390451L (column 75)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391949R (column 76)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395729K (column 77)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394322R (column 78)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398005J (column 79)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393447A (column 80)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393433L (column 81)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392138C (column 82)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390507L (column 83)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399604C (column 84)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390381T (column 85)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392803T (column 86)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397262C (column 87)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399716W (column 88)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399737J (column 89)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396730L (column 90)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396954X (column 91)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399464L (column 92)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395750C (column 93)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392250C (column 94)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399758V (column 95)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394574K (column 96)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392992R (column 97)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392600T (column 98)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130397977J (column 99)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130396534C (column 100)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394889C (column 101)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399009K (column 102)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392012W (column 103)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391095W (column 104)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396737C (column 105)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396023A (column 106)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390745V (column 107)": {
+          "type": "float64",
+          "missing": 49
+        },
+        "A130397634F (column 108)": {
+          "type": "float64",
+          "missing": 49
+        },
+        "A130390395F (column 109)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395393T (column 110)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390759J (column 111)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398974V (column 112)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390262A (column 113)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396499J (column 114)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398523J (column 115)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390773C (column 116)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393811K (column 117)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395120K (column 118)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395813A (column 119)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393664W (column 120)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397024W (column 121)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394763W (column 122)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398551T (column 123)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397346L (column 124)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391333T (column 125)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390969F (column 126)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393916F (column 127)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130389996R (column 128)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399023F (column 129)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397143L (column 130)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395946F (column 131)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394175A (column 132)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393475K (column 133)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398397F (column 134)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394315T (column 135)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396758R (column 136)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392075F (column 137)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395869L (column 138)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394686C (column 139)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397080R (column 140)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398341V (column 141)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393125K (column 142)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390885W (column 143)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390010F (column 144)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390486L (column 145)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394644F (column 146)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130394665T (column 147)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398729R (column 148)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391613K (column 149)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397192J (column 150)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390297A (column 151)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396569C (column 152)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393692F (column 153)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392887L (column 154)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396800J (column 155)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395967T (column 156)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393552C (column 157)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397564K (column 158)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396044L (column 159)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391130T (column 160)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393349W (column 161)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399534J (column 162)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392341K (column 163)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392348A (column 164)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396226A (column 165)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399681J (column 166)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392537L (column 167)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393867W (column 168)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393888J (column 169)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391466W (column 170)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398827V (column 171)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395232C (column 172)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399121K (column 173)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396597L (column 174)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398715A (column 175)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393727V (column 176)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390374V (column 177)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391711R (column 178)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390549K (column 179)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393216T (column 180)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390556J (column 181)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396835J (column 182)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393069C (column 183)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391907T (column 184)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395344W (column 185)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395673K (column 186)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398117A (column 187)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395694W (column 188)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394490A (column 189)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390416F (column 190)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395596T (column 191)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390542V (column 192)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395624R (column 193)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391228R (column 194)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393783L (column 195)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396163C (column 196)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391487J (column 197)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396926R (column 198)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398166W (column 199)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393587C (column 200)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394826V (column 201)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396261J (column 202)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130396947A (column 203)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397774J (column 204)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394546A (column 205)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130390087C (column 206)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391739T (column 207)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393251X (column 208)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398145K (column 209)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391697F (column 210)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395575F (column 211)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393454X (column 212)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395904J (column 213)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392145A (column 214)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391823J (column 215)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393468L (column 216)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397935K (column 217)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390248F (column 218)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397269V (column 219)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393608C (column 220)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393615A (column 221)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399247T (column 222)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396961W (column 223)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396968L (column 224)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390703W (column 225)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394868T (column 226)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392271R (column 227)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395764T (column 228)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391676V (column 229)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395218J (column 230)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130394392W (column 231)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130398988J (column 232)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398481W (column 233)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130391550L (column 234)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398208J (column 235)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394903L (column 236)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394406X (column 237)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391067L (column 238)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399492W (column 239)": {
+          "type": "float64",
+          "missing": 49
+        },
+        "A130396310T (column 240)": {
+          "type": "float64",
+          "missing": 49
+        },
+        "A130393013T (column 241)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395400C (column 242)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398222C (column 243)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398981T (column 244)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395372F (column 245)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396506V (column 246)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391102J (column 247)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390780A (column 248)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395099C (column 249)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397515R (column 250)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399513W (column 251)": {
+          "type": "float64",
+          "missing": 79
+        }
+      }
+    },
+    "Data5": {
+      "rows": 110,
+      "columns": 57,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "time": {
+          "type": "datetime64[ns]",
+          "missing": 0,
+          "range": [
+            "2017-09-01 00:00:00",
+            "2026-10-01 00:00:00"
+          ]
+        },
+        "A130394924X (column 2)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130397031V (column 3)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398418F (column 4)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130399786C (column 5)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393685J (column 6)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397592V (column 7)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397171W (column 8)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395204V (column 9)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397529C (column 10)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391564A (column 11)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397150K (column 12)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390927J (column 13)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397858T (column 14)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395932T (column 15)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390941C (column 16)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391690R (column 17)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396765L (column 18)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390836A (column 19)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395876K (column 20)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397066V (column 21)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392117T (column 22)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398348K (column 23)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397984F (column 24)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394707C (column 25)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397536A (column 26)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395547W (column 27)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397052F (column 28)": {
+          "type": "float64",
+          "missing": 58
+        },
+        "A130398299A (column 29)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398736L (column 30)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399086R (column 31)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398425C (column 32)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391592K (column 33)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392866A (column 34)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399807C (column 35)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390304L (column 36)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391837W (column 37)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130398446R (column 38)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392201J (column 39)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392530W (column 40)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130392320X (column 41)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398614R (column 42)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130393356V (column 43)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130393342F (column 44)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397367X (column 45)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130396079L (column 46)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130395162J (column 47)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130394805J (column 48)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130391312F (column 49)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130398778K (column 50)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395183V (column 51)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130395288R (column 52)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130390101L (column 53)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130397641C (column 54)": {
+          "type": "float64",
+          "missing": 79
+        },
+        "A130399128A (column 55)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130394238X (column 56)": {
+          "type": "float64",
+          "missing": 0
+        },
+        "A130392488C (column 57)": {
+          "type": "float64",
+          "missing": 0
+        }
+      }
+    },
+    "Enquiries": {
+      "rows": 0,
+      "columns": 2,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "time": {
+          "type": "empty",
+          "missing": 0
+        },
+        "E N Q U I R I E S (column 2)": {
+          "type": "empty",
+          "missing": 0
+        }
+      }
+    }
+  },
+  "rent_series": [
+    [
+      "Index Numbers ;  Rents ;  Sydney ;",
+      "A130392586J",
+      "2022-07-01 00:00:00",
+      "2026-10-01 00:00:00",
+      52
+    ],
+    [
+      "Index Numbers ;  Rents ;  Sydney ;",
+      "A130390458C",
+      "2022-07-01 00:00:00",
+      "2026-10-01 00:00:00",
+      52
+    ],
+    [
+      "Index Numbers ;  Rents ;  Melbourne ;",
+      "A130397627J",
+      "2022-07-01 00:00:00",
+      "2026-10-01 00:00:00",
+      52
+    ],
+    [
+      "Index Numbers ;  Rents ;  Melbourne ;",
+      "A130390465A",
+      "2022-07-01 00:00:00",
+      "2026-10-01 00:00:00",
+      52
+    ]
+  ]
+}

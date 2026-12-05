@@ -1,0 +1,36 @@
+{
+  "path": "data/raw/electricity/Tariffs.xlsx",
+  "bytes": 245384,
+  "sha256": "8a2eff6dcb737aee96cfa6c357d2947604d7f812896405c2ab5f98433d2cb150",
+  "tables": {
+    "Sheet1": {
+      "rows": 17520,
+      "columns": 2,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "TariffDateTime": {
+          "type": "datetime64[ns]",
+          "missing": 0,
+          "range": [
+            "2013-01-01 00:00:00",
+            "2013-12-31 23:30:00"
+          ]
+        },
+        "Tariff": {
+          "type": "text or mixed",
+          "missing": 0
+        }
+      }
+    },
+    "Sheet2": {
+      "role": "documentation or empty sheet",
+      "nonempty_rows": 0,
+      "occupied_columns": 0
+    },
+    "Sheet3": {
+      "role": "documentation or empty sheet",
+      "nonempty_rows": 0,
+      "occupied_columns": 0
+    }
+  }
+}

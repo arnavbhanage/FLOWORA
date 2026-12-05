@@ -1,0 +1,43 @@
+{
+  "path": "data/raw/fuel/VED_Static_Data_PHEV&EV.xlsx",
+  "bytes": 9763,
+  "sha256": "e0f2b4d7a360074c17fd00068d8d8bf898f0e650f0cdda43c7e10883f6bf9340",
+  "tables": {
+    "Sheet1": {
+      "rows": 27,
+      "columns": 7,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "VehId": {
+          "type": "int64",
+          "missing": 0,
+          "distinct": 27
+        },
+        "EngineType": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Vehicle Class": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Engine Configuration & Displacement": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Transmission": {
+          "type": "text or mixed",
+          "missing": 15
+        },
+        "Drive Wheels": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Generalized_Weight": {
+          "type": "int64",
+          "missing": 0
+        }
+      }
+    }
+  }
+}

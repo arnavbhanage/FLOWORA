@@ -1,0 +1,96 @@
+{
+  "path": "data/raw/rent/seoul.parquet",
+  "bytes": 16291062,
+  "sha256": "f659c530808746e735c524a46abd477e5ccdc8fd3ce3094bb522d0cb303e30f7",
+  "tables": {
+    "contracts": {
+      "rows": 1220346,
+      "columns": 19,
+      "duplicate_full_row_excess": 52749,
+      "fields": {
+        "apartment_name": {
+          "type": "VARCHAR",
+          "missing": 0
+        },
+        "build_year": {
+          "type": "BIGINT",
+          "missing": 0
+        },
+        "deal_year": {
+          "type": "BIGINT",
+          "missing": 0
+        },
+        "deal_month": {
+          "type": "BIGINT",
+          "missing": 0
+        },
+        "deal_day": {
+          "type": "BIGINT",
+          "missing": 0
+        },
+        "deposit": {
+          "type": "BIGINT",
+          "missing": 0
+        },
+        "monthly_rent": {
+          "type": "BIGINT",
+          "missing": 0
+        },
+        "exclusive_area": {
+          "type": "DOUBLE",
+          "missing": 0
+        },
+        "floor": {
+          "type": "BIGINT",
+          "missing": 0
+        },
+        "jibun": {
+          "type": "VARCHAR",
+          "missing": 0
+        },
+        "district": {
+          "type": "VARCHAR",
+          "missing": 0
+        },
+        "region_code": {
+          "type": "VARCHAR",
+          "missing": 0
+        },
+        "contract_type": {
+          "type": "VARCHAR",
+          "missing": 415570
+        },
+        "contract_term": {
+          "type": "VARCHAR",
+          "missing": 438866
+        },
+        "previous_deposit": {
+          "type": "BIGINT",
+          "missing": 952847
+        },
+        "previous_monthly_rent": {
+          "type": "BIGINT",
+          "missing": 1137590
+        },
+        "use_request_right": {
+          "type": "VARCHAR",
+          "missing": 1097114
+        },
+        "road_name": {
+          "type": "VARCHAR",
+          "missing": 397
+        },
+        "deal_date": {
+          "type": "VARCHAR",
+          "missing": 0
+        }
+      }
+    }
+  },
+  "coverage": [
+    "2020-01-01",
+    "2024-12-31",
+    25,
+    728491
+  ]
+}

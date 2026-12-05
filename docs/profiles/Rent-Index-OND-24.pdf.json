@@ -1,0 +1,59 @@
+{
+  "path": "data/raw/rent/Rent-Index-OND-24.pdf",
+  "bytes": 6841433,
+  "sha256": "16d831d6ff80d9b91d2158958d030948dac37ff404170f12c3f71b3aa4af50fe",
+  "tables": {
+    "page 5 city overview": {
+      "rows": 14,
+      "columns": 7,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "area": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "demand_qoq": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "supply_qoq": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "demand_yoy": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "supply_yoy": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "rent_qoq": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "rent_yoy": {
+          "type": "text or mixed",
+          "missing": 0
+        }
+      }
+    }
+  },
+  "pages": 34,
+  "areas": [
+    "Ahmedabad",
+    "Bengaluru",
+    "Chennai",
+    "Delhi",
+    "Greater Noida",
+    "Gurugram",
+    "Hyderabad",
+    "Kolkata",
+    "Mumbai",
+    "Navi Mumbai",
+    "Noida",
+    "Pune",
+    "Thane",
+    "India"
+  ]
+}

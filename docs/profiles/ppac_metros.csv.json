@@ -1,0 +1,34 @@
+{
+  "path": "data/raw/fuel/ppac_metros.csv",
+  "bytes": 898923,
+  "sha256": "22b132767de5a8447af2765570a4cb62a47f78fd8486a86116a2c9e308f03374",
+  "tables": {
+    "data": {
+      "rows": 27672,
+      "columns": 4,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "date": {
+          "type": "text or mixed",
+          "missing": 0,
+          "range": [
+            "2017-06-16",
+            "2026-12-04"
+          ]
+        },
+        "city": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "fuel_type": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "inr_per_litre": {
+          "type": "numeric",
+          "missing": 0
+        }
+      }
+    }
+  }
+}

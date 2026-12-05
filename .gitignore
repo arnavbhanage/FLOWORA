@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated data and artifacts
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+artifacts/models/*
+!artifacts/models/.gitkeep
+artifacts/metrics/*
+!artifacts/metrics/.gitkeep
+
+# Local environment and editor files
+.env
+.vscode/
+
+/data/raw/**/*
+!/data/raw/**/
+!/data/raw/**/.gitkeep
+/data/external/**/*
+!/data/external/**/
+!/data/external/**/.gitkeep
+.env.*
+!.env.example
+*.pem
+*.key
+/secrets/
+/credentials*.json
+client_secret*.json
+service-account*.json
+*.pfx
+*.p12

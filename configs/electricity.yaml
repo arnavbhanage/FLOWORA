@@ -1,0 +1,21 @@
+project:
+  name: flowora
+  category: electricity
+
+paths:
+  raw_data: data/raw/electricity
+  external_data: data/external
+  interim_data: data/interim/electricity
+  processed_data: data/processed/electricity
+  models: artifacts/models/electricity
+  metrics: artifacts/metrics/electricity
+
+data:
+  # Update these fields to match the selected dataset before running a pipeline.
+  date_column: null
+  target_column: null
+  frequency: monthly
+
+evaluation:
+  test_size: 0.2
+  random_state: 42

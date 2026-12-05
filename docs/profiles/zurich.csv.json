@@ -1,0 +1,135 @@
+{
+  "path": "data/raw/rent/zurich.csv",
+  "bytes": 762657,
+  "sha256": "eab74746cd01216ca80296ab1371bc1e545a09709e0c8df441299cc644d25476",
+  "tables": {
+    "data": {
+      "rows": 3948,
+      "columns": 29,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "StichtagDatJahr": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "StichtagDatMonat": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "RaumeinheitSort": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "RaumeinheitLang": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "GliederungSort": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "GliederungLang": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "ZimmerSort": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ZimmerLang": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "GemeinnuetzigSort": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "GemeinnuetzigLang": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "EinheitSort": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "EinheitLang": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "PreisartSort": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "PreisartLang": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "mean": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "meanl": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "meanu": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "qu25": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "qu25l": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "qu25u": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "qu50": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "qu50l": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "qu50u": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "qu75": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "qu75l": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "qu75u": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "Domain": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "Sample1": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "Sample2": {
+          "type": "numeric",
+          "missing": 0
+        }
+      }
+    }
+  },
+  "waves": [
+    "2022.04",
+    "2024.04",
+    "2026.04"
+  ]
+}

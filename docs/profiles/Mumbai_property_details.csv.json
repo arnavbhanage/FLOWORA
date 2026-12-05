@@ -1,0 +1,92 @@
+{
+  "path": "data/raw/rent/Mumbai_property_details.csv",
+  "bytes": 6601175,
+  "sha256": "238704ff5dd8bc85e8effdb90183c40b612f4848516cfc342abdf99bec200d94",
+  "tables": {
+    "data": {
+      "rows": 23405,
+      "columns": 18,
+      "duplicate_full_row_excess": 3111,
+      "fields": {
+        "Title": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Price": {
+          "type": "text or mixed",
+          "missing": 2
+        },
+        "Area": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "BHK": {
+          "type": "text or mixed",
+          "missing": 411
+        },
+        "Bathrooms": {
+          "type": "text or mixed",
+          "missing": 204
+        },
+        "Furnished": {
+          "type": "text or mixed",
+          "missing": 189
+        },
+        "Balconies": {
+          "type": "text or mixed",
+          "missing": 13017
+        },
+        "Floor": {
+          "type": "text or mixed",
+          "missing": 1120
+        },
+        "Ownership": {
+          "type": "text or mixed",
+          "missing": 20570
+        },
+        "Facing": {
+          "type": "text or mixed",
+          "missing": 4281
+        },
+        "Amenities": {
+          "type": "text or mixed",
+          "missing": 5313
+        },
+        "Transaction Type": {
+          "type": "text or mixed",
+          "missing": 7,
+          "distinct": 1
+        },
+        "Property Type": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Location": {
+          "type": "text or mixed",
+          "missing": 0,
+          "distinct": 1
+        },
+        "Year of Construction": {
+          "type": "numeric",
+          "missing": 8520
+        },
+        "Is Luxury": {
+          "type": "text or mixed",
+          "missing": 2
+        },
+        "Description": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Property Image": {
+          "type": "text or mixed",
+          "missing": 3798
+        }
+      }
+    }
+  },
+  "transaction_types": {
+    "Rent": 23398,
+    "": 7
+  }
+}

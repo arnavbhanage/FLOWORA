@@ -1,0 +1,2 @@
+"""Recurring electricity expense modeling."""
+

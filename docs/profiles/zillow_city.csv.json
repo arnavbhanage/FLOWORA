@@ -1,0 +1,660 @@
+{
+  "path": "data/raw/rent/zillow_city.csv",
+  "bytes": 4937672,
+  "sha256": "6dea7f7360995405fcab4f4088c7795b6775977a35af585a109c48e66b07856a",
+  "tables": {
+    "data": {
+      "rows": 4405,
+      "columns": 150,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "RegionID": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 4405
+        },
+        "SizeRank": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "RegionName": {
+          "type": "text or mixed",
+          "missing": 0,
+          "distinct": 3652
+        },
+        "RegionType": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "StateName": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "State": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Metro": {
+          "type": "text or mixed",
+          "missing": 59
+        },
+        "CountyName": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "2015-01-31": {
+          "type": "numeric",
+          "missing": 3774
+        },
+        "2015-02-28": {
+          "type": "numeric",
+          "missing": 3770
+        },
+        "2015-03-31": {
+          "type": "numeric",
+          "missing": 3756
+        },
+        "2015-04-30": {
+          "type": "numeric",
+          "missing": 3748
+        },
+        "2015-05-31": {
+          "type": "numeric",
+          "missing": 3741
+        },
+        "2015-06-30": {
+          "type": "numeric",
+          "missing": 3741
+        },
+        "2015-07-31": {
+          "type": "numeric",
+          "missing": 3738
+        },
+        "2015-08-31": {
+          "type": "numeric",
+          "missing": 3733
+        },
+        "2015-09-30": {
+          "type": "numeric",
+          "missing": 3733
+        },
+        "2015-10-31": {
+          "type": "numeric",
+          "missing": 3730
+        },
+        "2015-11-30": {
+          "type": "numeric",
+          "missing": 3729
+        },
+        "2015-12-31": {
+          "type": "numeric",
+          "missing": 3717
+        },
+        "2016-01-31": {
+          "type": "numeric",
+          "missing": 3699
+        },
+        "2016-02-29": {
+          "type": "numeric",
+          "missing": 3685
+        },
+        "2016-03-31": {
+          "type": "numeric",
+          "missing": 3670
+        },
+        "2016-04-30": {
+          "type": "numeric",
+          "missing": 3655
+        },
+        "2016-05-31": {
+          "type": "numeric",
+          "missing": 3598
+        },
+        "2016-06-30": {
+          "type": "numeric",
+          "missing": 3585
+        },
+        "2016-07-31": {
+          "type": "numeric",
+          "missing": 3583
+        },
+        "2016-08-31": {
+          "type": "numeric",
+          "missing": 3581
+        },
+        "2016-09-30": {
+          "type": "numeric",
+          "missing": 3578
+        },
+        "2016-10-31": {
+          "type": "numeric",
+          "missing": 3574
+        },
+        "2016-11-30": {
+          "type": "numeric",
+          "missing": 3569
+        },
+        "2016-12-31": {
+          "type": "numeric",
+          "missing": 3553
+        },
+        "2017-01-31": {
+          "type": "numeric",
+          "missing": 3525
+        },
+        "2017-02-28": {
+          "type": "numeric",
+          "missing": 3524
+        },
+        "2017-03-31": {
+          "type": "numeric",
+          "missing": 3519
+        },
+        "2017-04-30": {
+          "type": "numeric",
+          "missing": 3515
+        },
+        "2017-05-31": {
+          "type": "numeric",
+          "missing": 3508
+        },
+        "2017-06-30": {
+          "type": "numeric",
+          "missing": 3505
+        },
+        "2017-07-31": {
+          "type": "numeric",
+          "missing": 3500
+        },
+        "2017-08-31": {
+          "type": "numeric",
+          "missing": 3499
+        },
+        "2017-09-30": {
+          "type": "numeric",
+          "missing": 3493
+        },
+        "2017-10-31": {
+          "type": "numeric",
+          "missing": 3485
+        },
+        "2017-11-30": {
+          "type": "numeric",
+          "missing": 3482
+        },
+        "2017-12-31": {
+          "type": "numeric",
+          "missing": 3473
+        },
+        "2018-01-31": {
+          "type": "numeric",
+          "missing": 3445
+        },
+        "2018-02-28": {
+          "type": "numeric",
+          "missing": 3431
+        },
+        "2018-03-31": {
+          "type": "numeric",
+          "missing": 3418
+        },
+        "2018-04-30": {
+          "type": "numeric",
+          "missing": 3414
+        },
+        "2018-05-31": {
+          "type": "numeric",
+          "missing": 3407
+        },
+        "2018-06-30": {
+          "type": "numeric",
+          "missing": 3408
+        },
+        "2018-07-31": {
+          "type": "numeric",
+          "missing": 3404
+        },
+        "2018-08-31": {
+          "type": "numeric",
+          "missing": 3402
+        },
+        "2018-09-30": {
+          "type": "numeric",
+          "missing": 3402
+        },
+        "2018-10-31": {
+          "type": "numeric",
+          "missing": 3399
+        },
+        "2018-11-30": {
+          "type": "numeric",
+          "missing": 3392
+        },
+        "2018-12-31": {
+          "type": "numeric",
+          "missing": 3384
+        },
+        "2019-01-31": {
+          "type": "numeric",
+          "missing": 3356
+        },
+        "2019-02-28": {
+          "type": "numeric",
+          "missing": 3348
+        },
+        "2019-03-31": {
+          "type": "numeric",
+          "missing": 3343
+        },
+        "2019-04-30": {
+          "type": "numeric",
+          "missing": 3338
+        },
+        "2019-05-31": {
+          "type": "numeric",
+          "missing": 3335
+        },
+        "2019-06-30": {
+          "type": "numeric",
+          "missing": 3331
+        },
+        "2019-07-31": {
+          "type": "numeric",
+          "missing": 3331
+        },
+        "2019-08-31": {
+          "type": "numeric",
+          "missing": 3329
+        },
+        "2019-09-30": {
+          "type": "numeric",
+          "missing": 3329
+        },
+        "2019-10-31": {
+          "type": "numeric",
+          "missing": 3328
+        },
+        "2019-11-30": {
+          "type": "numeric",
+          "missing": 3329
+        },
+        "2019-12-31": {
+          "type": "numeric",
+          "missing": 3323
+        },
+        "2020-01-31": {
+          "type": "numeric",
+          "missing": 3313
+        },
+        "2020-02-29": {
+          "type": "numeric",
+          "missing": 3312
+        },
+        "2020-03-31": {
+          "type": "numeric",
+          "missing": 3304
+        },
+        "2020-04-30": {
+          "type": "numeric",
+          "missing": 3299
+        },
+        "2020-05-31": {
+          "type": "numeric",
+          "missing": 3292
+        },
+        "2020-06-30": {
+          "type": "numeric",
+          "missing": 3295
+        },
+        "2020-07-31": {
+          "type": "numeric",
+          "missing": 3294
+        },
+        "2020-08-31": {
+          "type": "numeric",
+          "missing": 3290
+        },
+        "2020-09-30": {
+          "type": "numeric",
+          "missing": 3293
+        },
+        "2020-10-31": {
+          "type": "numeric",
+          "missing": 3278
+        },
+        "2020-11-30": {
+          "type": "numeric",
+          "missing": 3268
+        },
+        "2020-12-31": {
+          "type": "numeric",
+          "missing": 3249
+        },
+        "2021-01-31": {
+          "type": "numeric",
+          "missing": 3220
+        },
+        "2021-02-28": {
+          "type": "numeric",
+          "missing": 3194
+        },
+        "2021-03-31": {
+          "type": "numeric",
+          "missing": 3151
+        },
+        "2021-04-30": {
+          "type": "numeric",
+          "missing": 3142
+        },
+        "2021-05-31": {
+          "type": "numeric",
+          "missing": 3128
+        },
+        "2021-06-30": {
+          "type": "numeric",
+          "missing": 3121
+        },
+        "2021-07-31": {
+          "type": "numeric",
+          "missing": 3116
+        },
+        "2021-08-31": {
+          "type": "numeric",
+          "missing": 3096
+        },
+        "2021-09-30": {
+          "type": "numeric",
+          "missing": 3072
+        },
+        "2021-10-31": {
+          "type": "numeric",
+          "missing": 3035
+        },
+        "2021-11-30": {
+          "type": "numeric",
+          "missing": 3018
+        },
+        "2021-12-31": {
+          "type": "numeric",
+          "missing": 2966
+        },
+        "2022-01-31": {
+          "type": "numeric",
+          "missing": 2889
+        },
+        "2022-02-28": {
+          "type": "numeric",
+          "missing": 2823
+        },
+        "2022-03-31": {
+          "type": "numeric",
+          "missing": 2771
+        },
+        "2022-04-30": {
+          "type": "numeric",
+          "missing": 2744
+        },
+        "2022-05-31": {
+          "type": "numeric",
+          "missing": 2706
+        },
+        "2022-06-30": {
+          "type": "numeric",
+          "missing": 2662
+        },
+        "2022-07-31": {
+          "type": "numeric",
+          "missing": 2642
+        },
+        "2022-08-31": {
+          "type": "numeric",
+          "missing": 2629
+        },
+        "2022-09-30": {
+          "type": "numeric",
+          "missing": 2617
+        },
+        "2022-10-31": {
+          "type": "numeric",
+          "missing": 2589
+        },
+        "2022-11-30": {
+          "type": "numeric",
+          "missing": 2565
+        },
+        "2022-12-31": {
+          "type": "numeric",
+          "missing": 2526
+        },
+        "2023-01-31": {
+          "type": "numeric",
+          "missing": 2468
+        },
+        "2023-02-28": {
+          "type": "numeric",
+          "missing": 2437
+        },
+        "2023-03-31": {
+          "type": "numeric",
+          "missing": 2379
+        },
+        "2023-04-30": {
+          "type": "numeric",
+          "missing": 2354
+        },
+        "2023-05-31": {
+          "type": "numeric",
+          "missing": 2321
+        },
+        "2023-06-30": {
+          "type": "numeric",
+          "missing": 2311
+        },
+        "2023-07-31": {
+          "type": "numeric",
+          "missing": 2307
+        },
+        "2023-08-31": {
+          "type": "numeric",
+          "missing": 2288
+        },
+        "2023-09-30": {
+          "type": "numeric",
+          "missing": 2281
+        },
+        "2023-10-31": {
+          "type": "numeric",
+          "missing": 2257
+        },
+        "2023-11-30": {
+          "type": "numeric",
+          "missing": 2234
+        },
+        "2023-12-31": {
+          "type": "numeric",
+          "missing": 2198
+        },
+        "2024-01-31": {
+          "type": "numeric",
+          "missing": 2112
+        },
+        "2024-02-29": {
+          "type": "numeric",
+          "missing": 2072
+        },
+        "2024-03-31": {
+          "type": "numeric",
+          "missing": 2042
+        },
+        "2024-04-30": {
+          "type": "numeric",
+          "missing": 2021
+        },
+        "2024-05-31": {
+          "type": "numeric",
+          "missing": 2008
+        },
+        "2024-06-30": {
+          "type": "numeric",
+          "missing": 1992
+        },
+        "2024-07-31": {
+          "type": "numeric",
+          "missing": 1986
+        },
+        "2024-08-31": {
+          "type": "numeric",
+          "missing": 1973
+        },
+        "2024-09-30": {
+          "type": "numeric",
+          "missing": 1966
+        },
+        "2024-10-31": {
+          "type": "numeric",
+          "missing": 1930
+        },
+        "2024-11-30": {
+          "type": "numeric",
+          "missing": 1912
+        },
+        "2024-12-31": {
+          "type": "numeric",
+          "missing": 1871
+        },
+        "2025-01-31": {
+          "type": "numeric",
+          "missing": 1776
+        },
+        "2025-02-28": {
+          "type": "numeric",
+          "missing": 1740
+        },
+        "2025-03-31": {
+          "type": "numeric",
+          "missing": 1676
+        },
+        "2025-04-30": {
+          "type": "numeric",
+          "missing": 1644
+        },
+        "2025-05-31": {
+          "type": "numeric",
+          "missing": 1623
+        },
+        "2025-06-30": {
+          "type": "numeric",
+          "missing": 1601
+        },
+        "2025-07-31": {
+          "type": "numeric",
+          "missing": 1582
+        },
+        "2025-08-31": {
+          "type": "numeric",
+          "missing": 1565
+        },
+        "2025-09-30": {
+          "type": "numeric",
+          "missing": 1558
+        },
+        "2025-10-31": {
+          "type": "numeric",
+          "missing": 1523
+        },
+        "2025-11-30": {
+          "type": "numeric",
+          "missing": 1492
+        },
+        "2025-12-31": {
+          "type": "numeric",
+          "missing": 1402
+        },
+        "2026-01-31": {
+          "type": "numeric",
+          "missing": 1269
+        },
+        "2026-02-28": {
+          "type": "numeric",
+          "missing": 1174
+        },
+        "2026-03-31": {
+          "type": "numeric",
+          "missing": 1026
+        },
+        "2026-04-30": {
+          "type": "numeric",
+          "missing": 966
+        },
+        "2026-05-31": {
+          "type": "numeric",
+          "missing": 897
+        },
+        "2026-06-30": {
+          "type": "numeric",
+          "missing": 829
+        },
+        "2026-07-31": {
+          "type": "numeric",
+          "missing": 745
+        },
+        "2026-08-31": {
+          "type": "numeric",
+          "missing": 652
+        },
+        "2026-09-30": {
+          "type": "numeric",
+          "missing": 488
+        },
+        "2026-10-31": {
+          "type": "numeric",
+          "missing": 2
+        }
+      }
+    }
+  },
+  "cities": {
+    "New York": [
+      "6181",
+      "2015-01-31",
+      "2026-10-31",
+      141
+    ],
+    "Los Angeles": [
+      "12447",
+      "2015-01-31",
+      "2026-10-31",
+      142
+    ],
+    "San Francisco": [
+      "20330",
+      "2015-01-31",
+      "2026-10-31",
+      140
+    ],
+    "Chicago": [
+      "17426",
+      "2015-01-31",
+      "2026-10-31",
+      142
+    ],
+    "Boston": [
+      "44269",
+      "2015-01-31",
+      "2026-10-31",
+      139
+    ],
+    "Seattle": [
+      "16037",
+      "2015-01-31",
+      "2026-10-31",
+      142
+    ],
+    "Miami": [
+      "12700",
+      "2015-01-31",
+      "2026-10-31",
+      141
+    ]
+  }
+}

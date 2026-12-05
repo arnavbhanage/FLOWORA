@@ -1,0 +1,74 @@
+{
+  "path": "data/raw/electricity/ukpn_feeders.csv",
+  "bytes": 336,
+  "sha256": "32f3c8f95995c7b4e273366f8aebe95f491ee54dca78ce81109f7a89f6a0440f",
+  "tables": {
+    "data": {
+      "rows": 0,
+      "columns": 15,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "dataset_id": {
+          "type": "empty",
+          "missing": 0
+        },
+        "dno": {
+          "type": "empty",
+          "missing": 0
+        },
+        "dno_alias": {
+          "type": "empty",
+          "missing": 0
+        },
+        "secondary_substation_id": {
+          "type": "empty",
+          "missing": 0
+        },
+        "lv_feeder_id": {
+          "type": "empty",
+          "missing": 0
+        },
+        "geopoint": {
+          "type": "empty",
+          "missing": 0
+        },
+        "aggregated_device_count_active": {
+          "type": "empty",
+          "missing": 0
+        },
+        "primary_consumption_active_import": {
+          "type": "empty",
+          "missing": 0
+        },
+        "secondary_consumption_active_import": {
+          "type": "empty",
+          "missing": 0
+        },
+        "total_consumption_active_import": {
+          "type": "empty",
+          "missing": 0
+        },
+        "aggregated_device_count_reactive": {
+          "type": "empty",
+          "missing": 0
+        },
+        "total_consumption_reactive_import": {
+          "type": "empty",
+          "missing": 0
+        },
+        "data_collection_log_timestamp": {
+          "type": "empty",
+          "missing": 0
+        },
+        "insert_time": {
+          "type": "empty",
+          "missing": 0
+        },
+        "last_modified_time": {
+          "type": "empty",
+          "missing": 0
+        }
+      }
+    }
+  }
+}

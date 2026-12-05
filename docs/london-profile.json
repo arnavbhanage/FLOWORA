@@ -1,0 +1,37 @@
+{
+  "file": "CC_LCL-FullData.csv",
+  "bytes": 8542818238,
+  "sha256": "1df23797368237f41831434b9add6540df8a68001dabf36242d52ca41807511f",
+  "rows": 167932474,
+  "columns": [
+    "LCLid",
+    "stdorToU",
+    "DateTime",
+    "KWH/hh (per half hour)"
+  ],
+  "types": [
+    "identifier",
+    "category",
+    "timestamp",
+    "decimal kWh or Null sentinel"
+  ],
+  "meters": 5566,
+  "duplicate_meter_timestamp_excess": 115453,
+  "duplicate_full_row_excess": 115453,
+  "missing": {
+    "LCLid": 0,
+    "stdorToU": 0,
+    "DateTime": 0,
+    "KWH/hh (per half hour)": 5560
+  },
+  "unparseable_including_missing": {
+    "timestamp": 0,
+    "kWh": 5560
+  },
+  "start": "2011-11-23 09:00:00.0000000",
+  "end": "2014-02-28 00:00:00.0000000",
+  "tariffs": [
+    "Std",
+    "ToU"
+  ]
+}

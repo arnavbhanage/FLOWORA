@@ -1,0 +1,38 @@
+{
+  "path": "data/raw/electricity/bareilly_weather.csv",
+  "bytes": 28558,
+  "sha256": "47e3dd4931b55310b8ca1e5f2b261595032742ef8a535ad5ed1fa29390ce4c6e",
+  "tables": {
+    "data": {
+      "rows": 915,
+      "columns": 5,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "time": {
+          "type": "text or mixed",
+          "missing": 0,
+          "range": [
+            "2019-05-01",
+            "2021-10-31"
+          ]
+        },
+        "temperature_2m_mean (°C)": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "temperature_2m_min (°C)": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "temperature_2m_max (°C)": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "precipitation_sum (mm)": {
+          "type": "numeric",
+          "missing": 0
+        }
+      }
+    }
+  }
+}

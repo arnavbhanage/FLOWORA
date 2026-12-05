@@ -1,0 +1,38 @@
+{
+  "path": "data/raw/electricity/london_weather.csv",
+  "bytes": 25418,
+  "sha256": "af1297375baab1a1794934796136a7c1aa5af56a5a64e6b48baceb18e765b925",
+  "tables": {
+    "data": {
+      "rows": 851,
+      "columns": 5,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "time": {
+          "type": "text or mixed",
+          "missing": 0,
+          "range": [
+            "2011-11-01",
+            "2014-02-28"
+          ]
+        },
+        "temperature_2m_mean (°C)": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "temperature_2m_min (°C)": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "temperature_2m_max (°C)": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "precipitation_sum (mm)": {
+          "type": "numeric",
+          "missing": 0
+        }
+      }
+    }
+  }
+}

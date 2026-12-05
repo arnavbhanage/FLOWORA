@@ -1,0 +1,45 @@
+{
+  "path": "data/raw/electricity/slovenia.zip",
+  "bytes": 246440,
+  "sha256": "16d1f674a6740d53e291edc3f4323b46f8aac96546922ab8d144597a28d2f779",
+  "tables": {
+    "Electricity_Consumption_dataset/2024_UTC.csv": {
+      "rows": 35136,
+      "columns": 2,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "Timestamp": {
+          "type": "text or mixed",
+          "missing": 0,
+          "range": [
+            "2023-12-31 23:15:00+00:00",
+            "2024-12-31 23:00:00+00:00"
+          ]
+        },
+        "Energy_A_plus": {
+          "type": "numeric",
+          "missing": 0
+        }
+      }
+    },
+    "Electricity_Consumption_dataset/2025_UTC.csv": {
+      "rows": 32064,
+      "columns": 2,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "Timestamp": {
+          "type": "text or mixed",
+          "missing": 0,
+          "range": [
+            "2024-12-31 23:15:00+00:00",
+            "2025-11-30 23:00:00+00:00"
+          ]
+        },
+        "Energy_A_plus": {
+          "type": "numeric",
+          "missing": 0
+        }
+      }
+    }
+  }
+}

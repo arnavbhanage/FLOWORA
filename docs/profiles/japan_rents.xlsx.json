@@ -1,0 +1,644 @@
+{
+  "path": "data/raw/rent/japan_rents.xlsx",
+  "bytes": 130351,
+  "sha256": "0e1825c7ccce88236dd08ec11304a43763f35342fda43ac366250b4792f0ff02",
+  "tables": {
+    "平成5年": {
+      "rows": 61,
+      "columns": 22,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "Excel column 2": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 3": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 4": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 5": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 6": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 7": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 8": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 9": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 10": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 11": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 12": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 13": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 14": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 15": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 16": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 17": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 18": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 19": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 20": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 21": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 22": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 23": {
+          "type": "int64",
+          "missing": 0
+        }
+      },
+      "covered_requested_labels": [
+        "Osaka-shi",
+        "Ku-area"
+      ]
+    },
+    "平成10年": {
+      "rows": 61,
+      "columns": 22,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "Excel column 2": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 3": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 4": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 5": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 6": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 7": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 8": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 9": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 10": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 11": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 12": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 13": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 14": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 15": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 16": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 17": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 18": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 19": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 20": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 21": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 22": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 23": {
+          "type": "int64",
+          "missing": 0
+        }
+      },
+      "covered_requested_labels": [
+        "Osaka-shi",
+        "Ku-area"
+      ]
+    },
+    "平成15年": {
+      "rows": 62,
+      "columns": 18,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "Excel column 2": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 3": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 4": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 5": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 6": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 7": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 8": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 9": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 10": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 11": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 12": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 13": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 14": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 15": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 16": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 17": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 18": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 19": {
+          "type": "int64",
+          "missing": 0
+        }
+      },
+      "covered_requested_labels": [
+        "Osaka-shi",
+        "Ku-area"
+      ]
+    },
+    "平成20年": {
+      "rows": 66,
+      "columns": 18,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "Excel column 2": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 3": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 4": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 5": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 6": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 7": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 8": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 9": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 10": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 11": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 12": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 13": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 14": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 15": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 16": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 17": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 18": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 19": {
+          "type": "int64",
+          "missing": 0
+        }
+      },
+      "covered_requested_labels": [
+        "Osaka-shi",
+        "Ku-area"
+      ]
+    },
+    "平成25年": {
+      "rows": 69,
+      "columns": 18,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "Excel column 2": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 3": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 4": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 5": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 6": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 7": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 8": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 9": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 10": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 11": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 12": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 13": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 14": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 15": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 16": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 17": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 18": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 19": {
+          "type": "int64",
+          "missing": 0
+        }
+      },
+      "covered_requested_labels": [
+        "Osaka-shi",
+        "Ku-area"
+      ]
+    },
+    "平成30年": {
+      "rows": 69,
+      "columns": 21,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "Excel column 2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "Excel column 3": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 4": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 5": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 6": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 7": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 8": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 9": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 10": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 11": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 12": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 13": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 14": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 15": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 16": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 17": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 18": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 19": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 20": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 21": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 22": {
+          "type": "int64",
+          "missing": 0
+        }
+      },
+      "covered_requested_labels": [
+        "Osaka-shi",
+        "Ku-area"
+      ]
+    },
+    "令和５年": {
+      "rows": 69,
+      "columns": 21,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "Excel column 2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "Excel column 3": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 4": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 5": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 6": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 7": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 8": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 9": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 10": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 11": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 12": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 13": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 14": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 15": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 16": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 17": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Excel column 18": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 19": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 20": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 21": {
+          "type": "int64",
+          "missing": 0
+        },
+        "Excel column 22": {
+          "type": "int64",
+          "missing": 0
+        }
+      },
+      "covered_requested_labels": [
+        "Osaka-shi",
+        "Ku-area"
+      ]
+    }
+  }
+}

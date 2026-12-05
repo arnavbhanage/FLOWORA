@@ -1,0 +1,35 @@
+{
+  "path": "data/raw/rent/Rental_Index_JFM24.pdf",
+  "bytes": 7155188,
+  "sha256": "567f8384bfcec45d1c5a413b990d6179115101da6aec75259909862802f3e66a",
+  "tables": {
+    "page 5 city overview": {
+      "rows": 14,
+      "columns": 7,
+      "duplicate_full_row_excess": 0,
+      "missing_cells": 0,
+      "types": [
+        "city label",
+        "six percentage changes"
+      ],
+      "method": "Visual count on the source page, matched by SHA-256"
+    }
+  },
+  "pages": 33,
+  "areas": [
+    "Ahmedabad",
+    "Bengaluru",
+    "Chennai",
+    "Delhi",
+    "Greater Noida",
+    "Gurugram",
+    "Hyderabad",
+    "Kolkata",
+    "Mumbai",
+    "Navi Mumbai",
+    "Noida",
+    "Pune",
+    "Thane",
+    "India"
+  ]
+}

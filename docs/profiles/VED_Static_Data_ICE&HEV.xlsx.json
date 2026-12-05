@@ -1,0 +1,43 @@
+{
+  "path": "data/raw/fuel/VED_Static_Data_ICE&HEV.xlsx",
+  "bytes": 21193,
+  "sha256": "addb23d937ef7d943620755f478cc5a24316a7d61dee232ffbfd9b6e50986dae",
+  "tables": {
+    "Sheet1": {
+      "rows": 357,
+      "columns": 7,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "VehId": {
+          "type": "int64",
+          "missing": 0,
+          "distinct": 357
+        },
+        "Vehicle Type": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Vehicle Class": {
+          "type": "text or mixed",
+          "missing": 352
+        },
+        "Engine Configuration & Displacement": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "Transmission": {
+          "type": "text or mixed",
+          "missing": 274
+        },
+        "Drive Wheels": {
+          "type": "empty",
+          "missing": 357
+        },
+        "Generalized_Weight": {
+          "type": "numeric",
+          "missing": 16
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "path": "data/raw/groceries/dunnhumby - Breakfast at the Frat.xlsx",
+  "bytes": 31634601,
+  "sha256": "61b1d77dd6d9298fed204cc231f2b853a4c7f79376cfc30231646e1e51d0daba",
+  "tables": {
+    "Glossary": {
+      "role": "documentation or empty sheet",
+      "nonempty_rows": 27,
+      "occupied_columns": 4
+    },
+    "dh Store Lookup": {
+      "rows": 79,
+      "columns": 9,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "STORE_ID": {
+          "type": "int64",
+          "missing": 0
+        },
+        "STORE_NAME": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "ADDRESS_CITY_NAME": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "ADDRESS_STATE_PROV_CODE": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "MSA_CODE": {
+          "type": "int64",
+          "missing": 0
+        },
+        "SEG_VALUE_NAME": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "PARKING_SPACE_QTY": {
+          "type": "numeric",
+          "missing": 52
+        },
+        "SALES_AREA_SIZE_NUM": {
+          "type": "int64",
+          "missing": 0
+        },
+        "AVG_WEEKLY_BASKETS": {
+          "type": "float64",
+          "missing": 0
+        }
+      }
+    },
+    "dh Products Lookup": {
+      "rows": 58,
+      "columns": 6,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "UPC": {
+          "type": "int64",
+          "missing": 0,
+          "distinct": 58
+        },
+        "DESCRIPTION": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "MANUFACTURER": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "CATEGORY": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SUB_CATEGORY": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "PRODUCT_SIZE": {
+          "type": "text or mixed",
+          "missing": 0
+        }
+      }
+    },
+    "dh Transaction Data": {
+      "rows": 524950,
+      "columns": 12,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "WEEK_END_DATE": {
+          "type": "datetime64[ns]",
+          "missing": 0,
+          "range": [
+            "2009-01-14 00:00:00",
+            "2012-01-04 00:00:00"
+          ]
+        },
+        "STORE_NUM": {
+          "type": "int64",
+          "missing": 0,
+          "distinct": 77
+        },
+        "UPC": {
+          "type": "int64",
+          "missing": 0,
+          "distinct": 55
+        },
+        "UNITS": {
+          "type": "int64",
+          "missing": 0
+        },
+        "VISITS": {
+          "type": "int64",
+          "missing": 0
+        },
+        "HHS": {
+          "type": "int64",
+          "missing": 0
+        },
+        "SPEND": {
+          "type": "float64",
+          "missing": 0
+        },
+        "PRICE": {
+          "type": "numeric",
+          "missing": 23
+        },
+        "BASE_PRICE": {
+          "type": "numeric",
+          "missing": 185
+        },
+        "FEATURE": {
+          "type": "int64",
+          "missing": 0
+        },
+        "DISPLAY": {
+          "type": "int64",
+          "missing": 0
+        },
+        "TPR_ONLY": {
+          "type": "int64",
+          "missing": 0
+        }
+      }
+    }
+  }
+}

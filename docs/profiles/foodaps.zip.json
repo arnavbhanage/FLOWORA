@@ -1,0 +1,4209 @@
+{
+  "path": "data/raw/groceries/foodaps.zip",
+  "bytes": 40907272,
+  "sha256": "3cf2450b6190065d844b8a9e53faa9dd97cbdc67f3b70cf75bc6829be26487ba",
+  "tables": {
+    "faps_access_puf.csv": {
+      "rows": 4826,
+      "columns": 87,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "hhnum": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 4826
+        },
+        "infousa_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "snap1": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "snap2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "snap3": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "snap4": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "snap5": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "snap6": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "snap7": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "snap8": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ss1": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ss2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ss3": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ss4": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ss5": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ss6": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ss7": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ss8": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "sm1": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "sm2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "sm3": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "sm4": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "sm5": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "sm6": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "sm7": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "sm8": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "co1": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "co2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "co3": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "co4": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "co5": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "co6": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "co7": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "co8": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "cs1": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "cs2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "cs3": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "cs4": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "cs5": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "cs6": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "cs7": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "cs8": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mlg1": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mlg2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mlg3": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mlg4": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mlg5": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mlg6": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mlg7": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mlg8": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "dist_ss": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "dist_sm": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "dist_co": {
+          "type": "numeric",
+          "missing": 2
+        },
+        "dist_cs": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "dist_mlg": {
+          "type": "numeric",
+          "missing": 3
+        },
+        "dist_walmart": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nearsnap_placeid": {
+          "type": "numeric",
+          "missing": 2060
+        },
+        "nearsnap_stype": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "nearsnap_dist": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nearsmss_placeid": {
+          "type": "numeric",
+          "missing": 366
+        },
+        "nearsmss_stype": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "nearsmss_dist": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ff1": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ff2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ff3": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ff4": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ff5": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ff6": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ff7": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ff8": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nonff1": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nonff2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nonff3": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nonff4": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nonff5": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nonff6": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nonff7": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nonff8": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nearff_sic1": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nearff_sic2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nearff_dist": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nearnonff_sic1": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nearnonff_sic2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nearnonff_dist": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nearmcd_sic1": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nearmcd_sic2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nearmcd_dist": {
+          "type": "numeric",
+          "missing": 0
+        }
+      }
+    },
+    "faps_fafhevent_puf.csv": {
+      "rows": 39120,
+      "columns": 82,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "eventid": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 39120
+        },
+        "hhnum": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 4352
+        },
+        "whogotpnum": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "whogot_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "athome": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "schoolmeal_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "date": {
+          "type": "text or mixed",
+          "missing": 0,
+          "range": [
+            "2012-04-18 00:00:00",
+            "2013-01-22 00:00:00"
+          ]
+        },
+        "date_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "startmon": {
+          "type": "numeric",
+          "missing": 0,
+          "range": [
+            "1",
+            "12"
+          ]
+        },
+        "daynum": {
+          "type": "numeric",
+          "missing": 0,
+          "range": [
+            "1",
+            "7"
+          ]
+        },
+        "daynum_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "placeid": {
+          "type": "numeric",
+          "missing": 6702
+        },
+        "placecateg": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "placecateg_ers": {
+          "type": "numeric",
+          "missing": 38967
+        },
+        "placetype": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "placeedit_type": {
+          "type": "numeric",
+          "missing": 37115
+        },
+        "placeedit_filltype": {
+          "type": "numeric",
+          "missing": 37115
+        },
+        "chain": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "placeedit_spaces": {
+          "type": "numeric",
+          "missing": 37115
+        },
+        "placeedit_case": {
+          "type": "numeric",
+          "missing": 37115
+        },
+        "placeedit_name": {
+          "type": "numeric",
+          "missing": 37115
+        },
+        "placeclean_flag": {
+          "type": "numeric",
+          "missing": 27
+        },
+        "placedist_s": {
+          "type": "numeric",
+          "missing": 6702
+        },
+        "placedist_d": {
+          "type": "numeric",
+          "missing": 6854
+        },
+        "placetime_d": {
+          "type": "numeric",
+          "missing": 6854
+        },
+        "placedist_w": {
+          "type": "numeric",
+          "missing": 6856
+        },
+        "placetime_w": {
+          "type": "numeric",
+          "missing": 6856
+        },
+        "placesnap": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "placesnaptype": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "free": {
+          "type": "numeric",
+          "missing": 53
+        },
+        "free_flag2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "totalpaid": {
+          "type": "numeric",
+          "missing": 205
+        },
+        "totalpaid_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "tipamt": {
+          "type": "numeric",
+          "missing": 31204
+        },
+        "tipamt_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "receiptreportedph": {
+          "type": "numeric",
+          "missing": 665
+        },
+        "receiptobserved": {
+          "type": "numeric",
+          "missing": 277
+        },
+        "couponsreported": {
+          "type": "numeric",
+          "missing": 57
+        },
+        "loyaltycard": {
+          "type": "numeric",
+          "missing": 58
+        },
+        "paytypenum": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "cash": {
+          "type": "numeric",
+          "missing": 1327
+        },
+        "check": {
+          "type": "numeric",
+          "missing": 1327
+        },
+        "creditcard": {
+          "type": "numeric",
+          "missing": 1327
+        },
+        "debitcard": {
+          "type": "numeric",
+          "missing": 1327
+        },
+        "ebt_snap": {
+          "type": "numeric",
+          "missing": 1327
+        },
+        "ebt_tanf": {
+          "type": "numeric",
+          "missing": 1327
+        },
+        "giftcard": {
+          "type": "numeric",
+          "missing": 1327
+        },
+        "schoollunchcard": {
+          "type": "numeric",
+          "missing": 1327
+        },
+        "paytype_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "iteminfotype": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "breakfast": {
+          "type": "numeric",
+          "missing": 1347
+        },
+        "lunch": {
+          "type": "numeric",
+          "missing": 1347
+        },
+        "dinner_supper": {
+          "type": "numeric",
+          "missing": 1347
+        },
+        "snack_drink": {
+          "type": "numeric",
+          "missing": 1347
+        },
+        "multmeals": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "meals_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "atepnum1": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "atepnum2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "atepnum3": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "atepnum4": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "atepnum5": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "atepnum6": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "atepnum7": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "atepnum8": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "atepnum9": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "atepnum10": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "atepnum11": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "atepnum12": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "atepnum13": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "atepnum14": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "numhhpeople": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "numotherpeople": {
+          "type": "numeric",
+          "missing": 3666
+        },
+        "booktype": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "bookpnum": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "whogotate": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "bookownergot": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "bookownerate": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "bookownerate_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "startdate_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "practice_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "capture_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "frommemory": {
+          "type": "numeric",
+          "missing": 0
+        }
+      }
+    },
+    "faps_fafhitem_puf.csv": {
+      "rows": 116074,
+      "columns": 26,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "hhnum": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 4305
+        },
+        "eventid": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 37407
+        },
+        "itemnum": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "bundlenum": {
+          "type": "numeric",
+          "missing": 99301
+        },
+        "bundletype": {
+          "type": "numeric",
+          "missing": 99122
+        },
+        "menugrp": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "nonschmealitem": {
+          "type": "numeric",
+          "missing": 20
+        },
+        "itemdesc": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "itemdescsource": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "quantity": {
+          "type": "numeric",
+          "missing": 443
+        },
+        "quantity_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "size": {
+          "type": "numeric",
+          "missing": 56789
+        },
+        "size_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "sizeunit": {
+          "type": "text or mixed",
+          "missing": 58185
+        },
+        "sizeunit_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "sizerelative": {
+          "type": "text or mixed",
+          "missing": 102334
+        },
+        "gramstotal": {
+          "type": "numeric",
+          "missing": 474
+        },
+        "additem_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "itemcost": {
+          "type": "numeric",
+          "missing": 4529
+        },
+        "itemcost_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "totitemcost": {
+          "type": "numeric",
+          "missing": 5309
+        },
+        "free": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "free_flag2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "impitemcost": {
+          "type": "numeric",
+          "missing": 111188
+        },
+        "impcostmethod": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "imptotcost": {
+          "type": "numeric",
+          "missing": 111189
+        }
+      }
+    },
+    "faps_fafhnutrient_puf.csv": {
+      "rows": 116074,
+      "columns": 120,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "hhnum": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 4305
+        },
+        "eventid": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 37407
+        },
+        "itemnum": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodcode": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "foodcodetype": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "codenot1112": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "usdadescmain": {
+          "type": "text or mixed",
+          "missing": 286
+        },
+        "usdadescadd": {
+          "type": "text or mixed",
+          "missing": 72687
+        },
+        "usdafoodcat1": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "usdafoodcat2": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "usdafoodcat4": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "foodgroup": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "recodedfinal": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodcodempr": {
+          "type": "numeric",
+          "missing": 71412
+        },
+        "gramsunit": {
+          "type": "numeric",
+          "missing": 474
+        },
+        "gramstotal": {
+          "type": "numeric",
+          "missing": 474
+        },
+        "grams_flag": {
+          "type": "numeric",
+          "missing": 474
+        },
+        "fluidozgrams": {
+          "type": "numeric",
+          "missing": 92197
+        },
+        "d_total": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "d_cheese": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "d_milk": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "d_yogurt": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "f_total": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "f_citmlb": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "f_other": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "f_juice": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "g_total": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "g_refined": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "g_whole": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "pf_total": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "pf_mps_total": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "pf_meat": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "pf_poult": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "pf_seafd_hi": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "pf_seafd_low": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "pf_organ": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "pf_curedmeat": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "pf_eggs": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "pf_soy": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "pf_nutsds": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "pf_legumes": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "v_legumes": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "v_total": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "v_drkgr": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "v_redor_total": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "v_redor_tomato": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "v_redor_other": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "v_starchy_total": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "v_starchy_potato": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "v_starchy_other": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "v_other": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "oils": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "solid_fats": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "add_sugars": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "a_drinks": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "energy": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "carb": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "dietfiber": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "totsug": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "totfat": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "satfat": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "monofat": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "polyfat": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "protein": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "alcohol": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "caroalpha": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "carobeta": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "chol": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "caffeine": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "calcium": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "choline": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "copper": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "crypt": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "folacid": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "foldfe": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "folfood": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "foltot": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "iron": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "lutein": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "lycopene": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "magnes": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "niacin": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "phosp": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "potass": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "retinol": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "ribofl": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "selenium": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "sodium": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "theobrom": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "thiamin": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "vitarae": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "vitb6": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "vitb12": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "vitb12add": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "vitc": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "vitd": {
+          "type": "numeric",
+          "missing": 23604
+        },
+        "vite": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "viteadd": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "vitk": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "water": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "zinc": {
+          "type": "numeric",
+          "missing": 286
+        },
+        "sfa40": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "sfa60": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "sfa80": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "sfa100": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "sfa120": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "sfa140": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "sfa160": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "sfa180": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "mfa161": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "mfa181": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "mfa201": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "mfa221": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "pfa182": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "pfa183": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "pfa184": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "pfa204": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "pfa205": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "pfa225": {
+          "type": "numeric",
+          "missing": 288
+        },
+        "pfa226": {
+          "type": "numeric",
+          "missing": 288
+        }
+      }
+    },
+    "faps_fahevent_puf.csv": {
+      "rows": 15998,
+      "columns": 73,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "eventid": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 15998
+        },
+        "hhnum": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 4412
+        },
+        "whogotpnum": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "athome": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "date": {
+          "type": "text or mixed",
+          "missing": 0,
+          "range": [
+            "2012-04-19 00:00:00",
+            "2013-01-22 00:00:00"
+          ]
+        },
+        "date_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "startmon": {
+          "type": "numeric",
+          "missing": 0,
+          "range": [
+            "1",
+            "12"
+          ]
+        },
+        "daynum": {
+          "type": "numeric",
+          "missing": 0,
+          "range": [
+            "1",
+            "7"
+          ]
+        },
+        "daynum_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "placeid": {
+          "type": "numeric",
+          "missing": 1557
+        },
+        "placecateg": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "placecateg_ers": {
+          "type": "numeric",
+          "missing": 15989
+        },
+        "placetype": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "placeedit_type": {
+          "type": "numeric",
+          "missing": 14990
+        },
+        "placeedit_spaces": {
+          "type": "numeric",
+          "missing": 14990
+        },
+        "placeedit_case": {
+          "type": "numeric",
+          "missing": 14990
+        },
+        "placeedit_name": {
+          "type": "numeric",
+          "missing": 14990
+        },
+        "placeclean_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "placedist_s": {
+          "type": "numeric",
+          "missing": 1557
+        },
+        "placedist_d": {
+          "type": "numeric",
+          "missing": 1555
+        },
+        "placetime_d": {
+          "type": "numeric",
+          "missing": 1555
+        },
+        "placedist_w": {
+          "type": "numeric",
+          "missing": 1555
+        },
+        "placetime_w": {
+          "type": "numeric",
+          "missing": 1555
+        },
+        "placesnap": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "placesnap_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "placesnaptype": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "free": {
+          "type": "numeric",
+          "missing": 91
+        },
+        "free_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "totalpaid": {
+          "type": "numeric",
+          "missing": 156
+        },
+        "totalpaid_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "receiptreportedbp": {
+          "type": "numeric",
+          "missing": 2609
+        },
+        "receiptreportedph": {
+          "type": "numeric",
+          "missing": 23
+        },
+        "receiptobserved": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "couponsreported": {
+          "type": "numeric",
+          "missing": 2079
+        },
+        "couponsobserved": {
+          "type": "numeric",
+          "missing": 2368
+        },
+        "loyaltycard": {
+          "type": "numeric",
+          "missing": 2028
+        },
+        "storesavings": {
+          "type": "numeric",
+          "missing": 2368
+        },
+        "couponsgeneral": {
+          "type": "numeric",
+          "missing": 3306
+        },
+        "paytypenum": {
+          "type": "numeric",
+          "missing": 518
+        },
+        "cash": {
+          "type": "numeric",
+          "missing": 518
+        },
+        "check": {
+          "type": "numeric",
+          "missing": 518
+        },
+        "creditcard": {
+          "type": "numeric",
+          "missing": 518
+        },
+        "debitcard": {
+          "type": "numeric",
+          "missing": 518
+        },
+        "ebt_snap": {
+          "type": "numeric",
+          "missing": 518
+        },
+        "ebt_snapamt": {
+          "type": "numeric",
+          "missing": 60
+        },
+        "snapamt_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ebt_tanf": {
+          "type": "numeric",
+          "missing": 518
+        },
+        "ebt_tanfamt": {
+          "type": "numeric",
+          "missing": 25
+        },
+        "ebt_unk": {
+          "type": "numeric",
+          "missing": 518
+        },
+        "ebt_unkamt": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "wic": {
+          "type": "numeric",
+          "missing": 518
+        },
+        "wicamt": {
+          "type": "numeric",
+          "missing": 4
+        },
+        "wicamt_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "giftcard": {
+          "type": "numeric",
+          "missing": 518
+        },
+        "paytype_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "itemstot": {
+          "type": "numeric",
+          "missing": 793
+        },
+        "itemsscanned": {
+          "type": "numeric",
+          "missing": 793
+        },
+        "itemsbook": {
+          "type": "numeric",
+          "missing": 793
+        },
+        "itemsblue": {
+          "type": "numeric",
+          "missing": 793
+        },
+        "itemsreceipt": {
+          "type": "numeric",
+          "missing": 793
+        },
+        "nummissprices": {
+          "type": "numeric",
+          "missing": 15961
+        },
+        "iteminfotype": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "reportmethod": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "booktype": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "bookpnum": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "startdate_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "scandate_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "abletoscanbp": {
+          "type": "numeric",
+          "missing": 1518
+        },
+        "abletoscanph": {
+          "type": "numeric",
+          "missing": 23
+        },
+        "practice_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "manualmatch_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "moved_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "multplaces_flag": {
+          "type": "numeric",
+          "missing": 0
+        }
+      }
+    },
+    "faps_fahitem_puf.csv": {
+      "rows": 143050,
+      "columns": 33,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "hhnum": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 4367
+        },
+        "eventid": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 15205
+        },
+        "itemnum": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "itemdesc": {
+          "type": "text or mixed",
+          "missing": 84810
+        },
+        "itemdescsource": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "itemdesc_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "barcode": {
+          "type": "text or mixed",
+          "missing": 33452
+        },
+        "barcodesource": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "upcreceiptmatch": {
+          "type": "numeric",
+          "missing": 140258
+        },
+        "iri": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "barcode_original": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "itemreportmethod": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "itemassignmethod": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "totgramsunadj": {
+          "type": "numeric",
+          "missing": 43088
+        },
+        "totgramsunadjimp": {
+          "type": "numeric",
+          "missing": 140017
+        },
+        "pkgsize": {
+          "type": "numeric",
+          "missing": 52538
+        },
+        "pkgsizeunit": {
+          "type": "text or mixed",
+          "missing": 42128
+        },
+        "fluidozgrams": {
+          "type": "numeric",
+          "missing": 117138
+        },
+        "eggsize": {
+          "type": "numeric",
+          "missing": 141225
+        },
+        "quantity": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "varwgtlbs": {
+          "type": "numeric",
+          "missing": 132828
+        },
+        "varwgtcount": {
+          "type": "numeric",
+          "missing": 137901
+        },
+        "pkgwtsource": {
+          "type": "numeric",
+          "missing": 42079
+        },
+        "totitemexp": {
+          "type": "numeric",
+          "missing": 7818
+        },
+        "totitemexpnocoupons": {
+          "type": "numeric",
+          "missing": 7818
+        },
+        "totstoresavings": {
+          "type": "numeric",
+          "missing": 7827
+        },
+        "coupons": {
+          "type": "numeric",
+          "missing": 11494
+        },
+        "totitemexp_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "free": {
+          "type": "numeric",
+          "missing": 205
+        },
+        "imputedexp": {
+          "type": "numeric",
+          "missing": 6006
+        },
+        "imputedvalue": {
+          "type": "numeric",
+          "missing": 1902
+        },
+        "imputemethod": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "scandate_flag": {
+          "type": "numeric",
+          "missing": 0
+        }
+      }
+    },
+    "faps_fahnutrients.csv": {
+      "rows": 143050,
+      "columns": 130,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "hhnum": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 4367
+        },
+        "eventid": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 15205
+        },
+        "itemnum": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodcode": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "foodcodetype": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "codenot1112": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "foodcodefped": {
+          "type": "numeric",
+          "missing": 142842
+        },
+        "foodcodeassignmethod": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "usdadescmain": {
+          "type": "text or mixed",
+          "missing": 4251
+        },
+        "usdadescadd": {
+          "type": "text or mixed",
+          "missing": 67771
+        },
+        "usdafoodcat1": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "usdafoodcat2": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "usdafoodcat4": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "recodedfinal": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodgroup": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodcodempr": {
+          "type": "numeric",
+          "missing": 116973
+        },
+        "foodcodempr_flag": {
+          "type": "numeric",
+          "missing": 11
+        },
+        "totgramsunadj": {
+          "type": "numeric",
+          "missing": 43088
+        },
+        "totgramsedible": {
+          "type": "numeric",
+          "missing": 43088
+        },
+        "totgramsunadjimp": {
+          "type": "numeric",
+          "missing": 140017
+        },
+        "totgramsedibleimp": {
+          "type": "numeric",
+          "missing": 140017
+        },
+        "dryweightcalc": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "fluidozgrams": {
+          "type": "numeric",
+          "missing": 117138
+        },
+        "eggsize": {
+          "type": "numeric",
+          "missing": 141225
+        },
+        "refuse": {
+          "type": "numeric",
+          "missing": 110736
+        },
+        "refuseedit": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "refusempr": {
+          "type": "numeric",
+          "missing": 111685
+        },
+        "refusesourcempr": {
+          "type": "numeric",
+          "missing": 111720
+        },
+        "d_total": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "d_cheese": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "d_milk": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "d_yogurt": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "f_total": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "f_citmlb": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "f_other": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "f_juice": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "g_total": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "g_refined": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "g_whole": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "pf_total": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "pf_mps_total": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "pf_meat": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "pf_poult": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "pf_seafd_hi": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "pf_seafd_low": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "pf_organ": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "pf_curedmeat": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "pf_eggs": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "pf_soy": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "pf_nutsds": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "pf_legumes": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "v_legumes": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "v_total": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "v_drkgr": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "v_redor_total": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "v_redor_tomato": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "v_redor_other": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "v_starchy_total": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "v_starchy_potato": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "v_starchy_other": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "v_other": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "oils": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "solid_fats": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "add_sugars": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "a_drinks": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "energy": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "carb": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "dietfiber": {
+          "type": "numeric",
+          "missing": 4371
+        },
+        "totsug": {
+          "type": "numeric",
+          "missing": 4534
+        },
+        "totfat": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "satfat": {
+          "type": "numeric",
+          "missing": 4296
+        },
+        "monofat": {
+          "type": "numeric",
+          "missing": 4299
+        },
+        "polyfat": {
+          "type": "numeric",
+          "missing": 4299
+        },
+        "protein": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "alcohol": {
+          "type": "numeric",
+          "missing": 4370
+        },
+        "caroalpha": {
+          "type": "numeric",
+          "missing": 4463
+        },
+        "carobeta": {
+          "type": "numeric",
+          "missing": 4447
+        },
+        "chol": {
+          "type": "numeric",
+          "missing": 4277
+        },
+        "caffeine": {
+          "type": "numeric",
+          "missing": 4539
+        },
+        "calcium": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "choline": {
+          "type": "numeric",
+          "missing": 4560
+        },
+        "copper": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "crypt": {
+          "type": "numeric",
+          "missing": 4479
+        },
+        "folacid": {
+          "type": "numeric",
+          "missing": 4273
+        },
+        "foldfe": {
+          "type": "numeric",
+          "missing": 4384
+        },
+        "folfood": {
+          "type": "numeric",
+          "missing": 4273
+        },
+        "foltot": {
+          "type": "numeric",
+          "missing": 4273
+        },
+        "iron": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "lutein": {
+          "type": "numeric",
+          "missing": 4468
+        },
+        "lycopene": {
+          "type": "numeric",
+          "missing": 4484
+        },
+        "magnes": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "niacin": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "phosp": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "potass": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "retinol": {
+          "type": "numeric",
+          "missing": 4277
+        },
+        "ribofl": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "selenium": {
+          "type": "numeric",
+          "missing": 4344
+        },
+        "sodium": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "theobrom": {
+          "type": "numeric",
+          "missing": 4539
+        },
+        "thiamin": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "vitarae": {
+          "type": "numeric",
+          "missing": 4289
+        },
+        "vitb6": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "vitb12": {
+          "type": "numeric",
+          "missing": 4277
+        },
+        "vitb12add": {
+          "type": "numeric",
+          "missing": 4587
+        },
+        "vitc": {
+          "type": "numeric",
+          "missing": 4274
+        },
+        "vitd": {
+          "type": "numeric",
+          "missing": 4280
+        },
+        "vite": {
+          "type": "numeric",
+          "missing": 4501
+        },
+        "viteadd": {
+          "type": "numeric",
+          "missing": 4591
+        },
+        "vitk": {
+          "type": "numeric",
+          "missing": 4482
+        },
+        "water": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "zinc": {
+          "type": "numeric",
+          "missing": 4251
+        },
+        "sfa40": {
+          "type": "numeric",
+          "missing": 4501
+        },
+        "sfa60": {
+          "type": "numeric",
+          "missing": 4501
+        },
+        "sfa80": {
+          "type": "numeric",
+          "missing": 4482
+        },
+        "sfa100": {
+          "type": "numeric",
+          "missing": 4475
+        },
+        "sfa120": {
+          "type": "numeric",
+          "missing": 4462
+        },
+        "sfa140": {
+          "type": "numeric",
+          "missing": 4420
+        },
+        "sfa160": {
+          "type": "numeric",
+          "missing": 4410
+        },
+        "sfa180": {
+          "type": "numeric",
+          "missing": 4410
+        },
+        "mfa161": {
+          "type": "numeric",
+          "missing": 4433
+        },
+        "mfa181": {
+          "type": "numeric",
+          "missing": 4410
+        },
+        "mfa201": {
+          "type": "numeric",
+          "missing": 4486
+        },
+        "mfa221": {
+          "type": "numeric",
+          "missing": 4494
+        },
+        "pfa182": {
+          "type": "numeric",
+          "missing": 4410
+        },
+        "pfa183": {
+          "type": "numeric",
+          "missing": 4420
+        },
+        "pfa184": {
+          "type": "numeric",
+          "missing": 4499
+        },
+        "pfa204": {
+          "type": "numeric",
+          "missing": 4495
+        },
+        "pfa205": {
+          "type": "numeric",
+          "missing": 4499
+        },
+        "pfa225": {
+          "type": "numeric",
+          "missing": 4499
+        },
+        "pfa226": {
+          "type": "numeric",
+          "missing": 4499
+        }
+      }
+    },
+    "faps_hhweights.csv": {
+      "rows": 4826,
+      "columns": 61,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "hhnum": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 4826
+        },
+        "hhwgt": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt1": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt3": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt4": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt5": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt6": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt7": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt8": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt9": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt10": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt11": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt12": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt13": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt14": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt15": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt16": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt17": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt18": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt19": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt20": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt21": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt22": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt23": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt24": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt25": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt26": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt27": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt28": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt29": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt30": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt31": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt32": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt33": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt34": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt35": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt36": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt37": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt38": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt39": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt40": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt41": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt42": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt43": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt44": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt45": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt46": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt47": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt48": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt49": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt50": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt51": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt52": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt53": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt54": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt55": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt56": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt57": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "tspsu": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "tsstrata": {
+          "type": "numeric",
+          "missing": 0
+        }
+      }
+    },
+    "faps_household_puf.csv": {
+      "rows": 4826,
+      "columns": 279,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "hhnum": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 4826
+        },
+        "initintrvmon": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "startmon": {
+          "type": "numeric",
+          "missing": 0,
+          "range": [
+            "1",
+            "12"
+          ]
+        },
+        "initfinaldays": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "initialdate_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "startdate_edit": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "startlag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "matchconsenthh": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nonmetro": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "region": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "rural": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "tsstrata": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "tspsu": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhwgt": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "targetgroup": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "resunitsize": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhsize": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "famsize": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "numguests": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "guestspay": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhsizechange": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhsizechild": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhsizemove": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "hhsizechangeoth": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "inchhavg_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "inchhavg_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "pctpovguidehh_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "povguide_hh": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "povthresh_hh": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "inchhimp1_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "inchhimp2_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "inchhimp3_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "inchhimp4_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "inchhimp5_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "inchhreported_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "incfamavg_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "povguide_fam": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "povthresh_fam": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "incfamreported_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "incworksheet": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "selfemployhh": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "selfemployfoodhh": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "jobchangeany": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "jobchangecat": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "earnlessnum_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "earnmorenum_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "earnsamenum": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "housingown": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "housingpub": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "housingsub": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "liqassets": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "anyvehicle": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "vehiclenum": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "caraccess": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "largeexp": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "exprentmrtg_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "exphomeins_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "expproptax_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "exppubtrans_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "expelectric_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "expheatfuel_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "expwastedisp_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "exphealthins_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "expcopay_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "expdoctor_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "exprx_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "expchildcare_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "expchildsupport_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "expadultcare_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "snapnowhh": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "snapnowreport": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "snapnowadmin": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "snapever": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "snap12mos": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "snaplastamt_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "snapusualamt": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "snapdays_initial": {
+          "type": "numeric",
+          "missing": 21
+        },
+        "snapdays1": {
+          "type": "numeric",
+          "missing": 21
+        },
+        "snapdays2": {
+          "type": "numeric",
+          "missing": 21
+        },
+        "snapdays3": {
+          "type": "numeric",
+          "missing": 21
+        },
+        "snapdays4": {
+          "type": "numeric",
+          "missing": 21
+        },
+        "snapdays5": {
+          "type": "numeric",
+          "missing": 21
+        },
+        "snapdays6": {
+          "type": "numeric",
+          "missing": 21
+        },
+        "snapdays7": {
+          "type": "numeric",
+          "missing": 21
+        },
+        "snapdays_final": {
+          "type": "numeric",
+          "missing": 21
+        },
+        "snapdays_initial_u": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "snapdays1_u": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "snapdays2_u": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "snapdays3_u": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "snapdays4_u": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "snapdays5_u": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "snapdays6_u": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "snapdays7_u": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "snapdays_final_u": {
+          "type": "numeric",
+          "missing": 18
+        },
+        "usdafoods": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "schservebrkfst": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "wiccategelig": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "anypregnant": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "wichh": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mealdelivery": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mealfacility": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "adltfsraw": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "adltfscat": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodsufficient": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodsecureq1": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodsecureq2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodsecureq3": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodsecureq4": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodsecureq5": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodsecureq6": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodsecureq7": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodsecureq8": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodsecureq9": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodsecureq10": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "grocerylistfreq": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "primstoreplaceid": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "primstoresnaptype": {
+          "type": "text or mixed",
+          "missing": 414
+        },
+        "primstoretype": {
+          "type": "numeric",
+          "missing": 22
+        },
+        "primstoreedit_type": {
+          "type": "numeric",
+          "missing": 4304
+        },
+        "primstoreedit_filltype": {
+          "type": "numeric",
+          "missing": 4304
+        },
+        "primstoredist_s": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "primstoredist_d": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "primstoretime_d": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "primstoredist_w": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "primstoretime_w": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "primstoretravelmode": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "primstoretravelcost": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "primstoretraveltime": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "primstoreprices": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "primstoreproduce": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "primstoremeat": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "primstorequality": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "primstorevariety": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "primstorespecial": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "primstoreclose": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "primstoreloyalty": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "primstoreothreason": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "whynotsupermkt1": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "whynotsupermkt2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "whynotsupermkt3": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "whynotsupermkt4": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "whynotsupermkt5": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "whynotsupermkt6": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "whynotsupermkt7": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "whynotsupermkt8": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "whynotsupermkt9": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "whynotsupermktoth": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "altstoreplaceid": {
+          "type": "numeric",
+          "missing": 26
+        },
+        "altstoresnaptype": {
+          "type": "text or mixed",
+          "missing": 1319
+        },
+        "altstoretype": {
+          "type": "numeric",
+          "missing": 639
+        },
+        "altstoreedit_type": {
+          "type": "numeric",
+          "missing": 4076
+        },
+        "altstoreedit_filltype": {
+          "type": "numeric",
+          "missing": 4076
+        },
+        "altstorereason": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "altstoredist_s": {
+          "type": "numeric",
+          "missing": 26
+        },
+        "altstoredist_d": {
+          "type": "numeric",
+          "missing": 26
+        },
+        "altstoretime_d": {
+          "type": "numeric",
+          "missing": 26
+        },
+        "altstoredist_w": {
+          "type": "numeric",
+          "missing": 26
+        },
+        "altstoretime_w": {
+          "type": "numeric",
+          "missing": 26
+        },
+        "evershopother": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodstorenum": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "shopconv": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "shopbigbox": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "shopclub": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "shopdollar": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "shopbakery": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "shopmeatfish": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "shopvegstand": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "shopanyother": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "shopothnone": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodpantry": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "gardenown": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "gardenelse": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "farmersmarket": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "huntfish": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "dietstatuspr": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "dietstatushh": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "healthycost": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "healthytime": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "healthytastepr": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "healthytastehh": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "eathealthyhh": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "myplate": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "myplatefollow": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mypyramid": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "foodpyramid": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mypyramidsearch": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mypyramidfollow": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "fruitsveg": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nutritionfacts": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nutritioneduc": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nutritionsearch": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "anyvegetarian": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "anylactoseintol": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "anyfoodallergy": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "allergywheat": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "allergymilk": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "allergyegg": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "allergyfish": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "allergyshellfish": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "allergycorn": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "allergypeanut": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "allergyothnut": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "allergysoy": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "allergyoth": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "anydieting": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "anytobacco": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "anyillness": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "fincondition": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "billrevfreq": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "billsontimefreq": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "payaboveminfreq": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "billpayprob6mos": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "evicted6mos": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "utilnotpaid6mos": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "cashadv6mos": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "paydayloan6mos": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "ndinnersouthh": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nmealshome": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nmealstogether": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mealguestany": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mealguest_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mealguestdays": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mealguestdays_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mealguestsun": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mealguestmon": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mealguesttue": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mealguestwed": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mealguestthu": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mealguestfri": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "mealguestsat": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestbrkfstsun_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestbrkfstmon_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestbrkfsttue_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestbrkfstwed_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestbrkfstthu_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestbrkfstfri_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestbrkfstsat_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestlunchsun_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestlunchmon_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestlunchtue_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestlunchwed_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestlunchthu_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestlunchfri_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestlunchsat_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestdinnersun_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestdinnermon_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestdinnertue_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestdinnerwed_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestdinnerthu_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestdinnerfri_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestdinnersat_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestsnacksun_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestsnackmon_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestsnacktue_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestsnackwed_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestsnackthu_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestsnackfri_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nguestsnacksat_r": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "units12": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "units34": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "elig_units1": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "elig_units2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "elig_units3": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "elig_units4": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "benest1_hh": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "benest2_hh": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "benest3_hh": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "benest4_hh": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "feedback1": {
+          "type": "numeric",
+          "missing": 88
+        },
+        "feedback2": {
+          "type": "numeric",
+          "missing": 49
+        },
+        "feedback3": {
+          "type": "numeric",
+          "missing": 44
+        },
+        "feedback4_1": {
+          "type": "numeric",
+          "missing": 46
+        },
+        "feedback4_2": {
+          "type": "numeric",
+          "missing": 46
+        },
+        "feedback4_3": {
+          "type": "numeric",
+          "missing": 46
+        },
+        "feedback4_4": {
+          "type": "numeric",
+          "missing": 46
+        },
+        "feedback4_5": {
+          "type": "numeric",
+          "missing": 46
+        },
+        "feedback4_6": {
+          "type": "numeric",
+          "missing": 46
+        },
+        "feedback4_7": {
+          "type": "numeric",
+          "missing": 46
+        },
+        "feedback4_8": {
+          "type": "numeric",
+          "missing": 46
+        }
+      }
+    },
+    "faps_individual_puf.csv": {
+      "rows": 14317,
+      "columns": 77,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "HHNUM": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 4826
+        },
+        "PNUM": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "INITINTRVMON": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "INITFINALDAYS": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "TSSTRATA": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "TSPSU": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "HHWGT": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "GUEST": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "FAMMEMBER": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "SEX": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "RELATION_R": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "AGE_R": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "AGE_R_FLAG": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "HISPANIC": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "RACECAT_R": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "EDUCCAT": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "MARITAL": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SPOUSEHHMEM": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "EMPLOYMENT": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "WORKCOMMUTETIME_R": {
+          "type": "text or mixed",
+          "missing": 131
+        },
+        "REASONNOWORK": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "WORKGETFOOD": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SCHLEVEL_R": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SCHTYPE": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SCHOPEN": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SCHBREAKSTARTMO": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SCHBREAKSTARTDY": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SCHBREAKSTARTYR": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SCHBREAKENDMO": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SCHBREAKENDDY": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SCHBREAKENDYR": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SCHBREAK_FLAG": {
+          "type": "numeric",
+          "missing": 14275
+        },
+        "SCHLUNCH": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SCHLUNCHDAYS": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SCHLUNCHCOST": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SCHBRKFSTRECVD": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SCHBRKFSTDAYS": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SCHBRKFSTCOST": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "AFTERSCHOOLCARE": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "AFTERSCHOOLSNACK": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "SUMMERPGMMEAL": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "CHILDCARE_R": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "CHILDCAREMEAL": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "CHILDCARESNACK": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "BREASTFEEDING": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "WICIND": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "WICTYPE": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "WICTIME": {
+          "type": "text or mixed",
+          "missing": 42
+        },
+        "WICTIMEUNIT": {
+          "type": "text or mixed",
+          "missing": 42
+        },
+        "NDINNERSOUT": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "VEGETARIAN": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "LACTOSEINTOL": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "FOODALLERGY": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "DIETING": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "HEALTHSTATUS": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "TOBACCO": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "BMI": {
+          "type": "text or mixed",
+          "missing": 680
+        },
+        "BMIPCT": {
+          "type": "text or mixed",
+          "missing": 375
+        },
+        "BMICAT": {
+          "type": "text or mixed",
+          "missing": 514
+        },
+        "BMICAT_FLAG": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "ANYINCOMEIND": {
+          "type": "text or mixed",
+          "missing": 2
+        },
+        "INCEARNINDAVG_R": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "INCEARNINDAVG_FLAG": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "INCUNEMPINDAVG_R": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "INCUNEMPINDAVG_FLAG": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "INCTRANSFERINDAVG_R": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "INCTRANSFERINDAVG_FLAG": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "INCRETDISINDAVG_R": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "INCRETDISINDAVG_FLAG": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "INCINVESTINDAVG_R": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "INCINVESTINDAVG_FLAG": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "INCOTHERINDAVG_R": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "INCOTHERINDAVG_FLAG": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "HOMETENURE": {
+          "type": "text or mixed",
+          "missing": 2
+        },
+        "YEARSRESIDENCE": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "USBORN": {
+          "type": "text or mixed",
+          "missing": 65
+        },
+        "USCITIZEN": {
+          "type": "text or mixed",
+          "missing": 65
+        }
+      }
+    },
+    "faps_meals_puf.csv": {
+      "rows": 12947,
+      "columns": 51,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "hhnum": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 4426
+        },
+        "pnum": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "order": {
+          "type": "numeric",
+          "missing": 804
+        },
+        "name_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "match_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "nodata_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "startmon": {
+          "type": "numeric",
+          "missing": 0,
+          "range": [
+            "1",
+            "12"
+          ]
+        },
+        "startdate_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "day1": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "day2": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "day3": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "day4": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "day5": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "day6": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "day7": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "days_flag": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "brkfst1": {
+          "type": "numeric",
+          "missing": 227
+        },
+        "brkfst2": {
+          "type": "numeric",
+          "missing": 285
+        },
+        "brkfst3": {
+          "type": "numeric",
+          "missing": 361
+        },
+        "brkfst4": {
+          "type": "numeric",
+          "missing": 427
+        },
+        "brkfst5": {
+          "type": "numeric",
+          "missing": 486
+        },
+        "brkfst6": {
+          "type": "numeric",
+          "missing": 607
+        },
+        "brkfst7": {
+          "type": "numeric",
+          "missing": 768
+        },
+        "lunch1": {
+          "type": "numeric",
+          "missing": 227
+        },
+        "lunch2": {
+          "type": "numeric",
+          "missing": 285
+        },
+        "lunch3": {
+          "type": "numeric",
+          "missing": 361
+        },
+        "lunch4": {
+          "type": "numeric",
+          "missing": 427
+        },
+        "lunch5": {
+          "type": "numeric",
+          "missing": 486
+        },
+        "lunch6": {
+          "type": "numeric",
+          "missing": 607
+        },
+        "lunch7": {
+          "type": "numeric",
+          "missing": 768
+        },
+        "dinner1": {
+          "type": "numeric",
+          "missing": 227
+        },
+        "dinner2": {
+          "type": "numeric",
+          "missing": 285
+        },
+        "dinner3": {
+          "type": "numeric",
+          "missing": 361
+        },
+        "dinner4": {
+          "type": "numeric",
+          "missing": 427
+        },
+        "dinner5": {
+          "type": "numeric",
+          "missing": 486
+        },
+        "dinner6": {
+          "type": "numeric",
+          "missing": 607
+        },
+        "dinner7": {
+          "type": "numeric",
+          "missing": 768
+        },
+        "snackam1": {
+          "type": "numeric",
+          "missing": 227
+        },
+        "snackam2": {
+          "type": "numeric",
+          "missing": 285
+        },
+        "snackam3": {
+          "type": "numeric",
+          "missing": 361
+        },
+        "snackam4": {
+          "type": "numeric",
+          "missing": 427
+        },
+        "snackam5": {
+          "type": "numeric",
+          "missing": 486
+        },
+        "snackam6": {
+          "type": "numeric",
+          "missing": 607
+        },
+        "snackam7": {
+          "type": "numeric",
+          "missing": 768
+        },
+        "snackpm1": {
+          "type": "numeric",
+          "missing": 227
+        },
+        "snackpm2": {
+          "type": "numeric",
+          "missing": 285
+        },
+        "snackpm3": {
+          "type": "numeric",
+          "missing": 361
+        },
+        "snackpm4": {
+          "type": "numeric",
+          "missing": 427
+        },
+        "snackpm5": {
+          "type": "numeric",
+          "missing": 486
+        },
+        "snackpm6": {
+          "type": "numeric",
+          "missing": 607
+        },
+        "snackpm7": {
+          "type": "numeric",
+          "missing": 768
+        }
+      }
+    }
+  }
+}

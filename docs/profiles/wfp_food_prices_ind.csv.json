@@ -1,0 +1,134 @@
+{
+  "path": "data/raw/groceries/wfp_food_prices_ind.csv",
+  "bytes": 25865442,
+  "sha256": "b9a197bc7cb5fa72342c960721057ecb308e0d8d1944cd616b2f8be1d2f06fe9",
+  "tables": {
+    "data": {
+      "rows": 216151,
+      "columns": 16,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "date": {
+          "type": "text or mixed",
+          "missing": 0,
+          "range": [
+            "1994-01-15",
+            "2026-10-15"
+          ]
+        },
+        "admin1": {
+          "type": "text or mixed",
+          "missing": 775,
+          "distinct": 31
+        },
+        "admin2": {
+          "type": "text or mixed",
+          "missing": 775
+        },
+        "market": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "market_id": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 170
+        },
+        "latitude": {
+          "type": "numeric",
+          "missing": 775
+        },
+        "longitude": {
+          "type": "numeric",
+          "missing": 775
+        },
+        "category": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "commodity": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "commodity_id": {
+          "type": "numeric",
+          "missing": 0,
+          "distinct": 41
+        },
+        "unit": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "priceflag": {
+          "type": "text or mixed",
+          "missing": 0,
+          "distinct": 1
+        },
+        "pricetype": {
+          "type": "text or mixed",
+          "missing": 0,
+          "distinct": 2
+        },
+        "currency": {
+          "type": "text or mixed",
+          "missing": 0,
+          "distinct": 1
+        },
+        "price": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "usdprice": {
+          "type": "numeric",
+          "missing": 0
+        }
+      }
+    }
+  },
+  "coverage": {
+    "admin1": [
+      "",
+      "Andaman and Nicobar",
+      "Andhra Pradesh",
+      "Assam",
+      "Bihar",
+      "Chandigarh",
+      "Chhattisgarh",
+      "Delhi",
+      "Goa",
+      "Gujarat",
+      "Haryana",
+      "Himachal Pradesh",
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "Nagaland",
+      "Orissa",
+      "Puducherry",
+      "Punjab",
+      "Rajasthan",
+      "Sikkim",
+      "Tamil Nadu",
+      "Telangana",
+      "Tripura",
+      "Uttar Pradesh",
+      "Uttarakhand",
+      "West Bengal"
+    ],
+    "currency": [
+      "INR"
+    ],
+    "pricetype": [
+      "Retail",
+      "Wholesale"
+    ],
+    "priceflag": [
+      "actual"
+    ]
+  }
+}

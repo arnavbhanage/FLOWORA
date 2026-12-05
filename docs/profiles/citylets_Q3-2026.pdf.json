@@ -1,0 +1,94 @@
+{
+  "path": "data/raw/rent/citylets_Q3-2026.pdf",
+  "bytes": 5315471,
+  "sha256": "81e8f8168fa20c84895b42bf8d4ce8f7182e2f8e3d8ca917db9792fb28a61d9c",
+  "tables": {
+    "Edinburgh": {
+      "rows": 5,
+      "columns": 9,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "beds": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "GBP per month": {
+          "type": "int64",
+          "missing": 0
+        },
+        "change 1y": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "change 5y": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "change 10y": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "days to let": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "days change": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "let within week": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "let within month": {
+          "type": "text or mixed",
+          "missing": 0
+        }
+      }
+    },
+    "Glasgow": {
+      "rows": 5,
+      "columns": 9,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "beds": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "GBP per month": {
+          "type": "int64",
+          "missing": 0
+        },
+        "change 1y": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "change 5y": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "change 10y": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "days to let": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "days change": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "let within week": {
+          "type": "text or mixed",
+          "missing": 0
+        },
+        "let within month": {
+          "type": "text or mixed",
+          "missing": 0
+        }
+      }
+    }
+  },
+  "pages": 23
+}

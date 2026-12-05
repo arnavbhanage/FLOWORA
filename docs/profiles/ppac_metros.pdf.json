@@ -1,0 +1,56 @@
+{
+  "path": "data/raw/fuel/ppac_metros.pdf",
+  "bytes": 3320385,
+  "sha256": "854837cf6195c3602b1e027f5fbc710905a2b9eb0d21819f6536fa23c44e6481",
+  "tables": {
+    "paired dates": {
+      "rows": 3459,
+      "columns": 9,
+      "duplicate_full_row_excess": 0,
+      "fields": {
+        "date": {
+          "type": "datetime64[ns]",
+          "missing": 0,
+          "range": [
+            "2017-06-16 00:00:00",
+            "2026-12-04 00:00:00"
+          ]
+        },
+        "petrol Delhi": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "petrol Mumbai": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "petrol Chennai": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "petrol Kolkata": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "diesel Delhi": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "diesel Mumbai": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "diesel Chennai": {
+          "type": "numeric",
+          "missing": 0
+        },
+        "diesel Kolkata": {
+          "type": "numeric",
+          "missing": 0
+        }
+      }
+    }
+  },
+  "pages": 34,
+  "other_date_lines": []
+}
