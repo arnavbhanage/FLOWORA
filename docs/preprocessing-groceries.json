@@ -1,0 +1,206 @@
+{
+  "journey_transactions": {
+    "rows": 1469307,
+    "columns": 13,
+    "bytes": 12312577,
+    "missing": {
+      "household_id": 0,
+      "store_id": 0,
+      "basket_id": 0,
+      "product_id": 0,
+      "quantity": 0,
+      "sales_value": 0,
+      "retail_disc": 0,
+      "coupon_disc": 0,
+      "coupon_match_disc": 0,
+      "week": 0,
+      "transaction_timestamp": 0,
+      "observation_date": 0,
+      "negative_quantity_or_value": 0
+    },
+    "types": {
+      "household_id": "VARCHAR",
+      "store_id": "VARCHAR",
+      "basket_id": "VARCHAR",
+      "product_id": "VARCHAR",
+      "quantity": "DOUBLE",
+      "sales_value": "DOUBLE",
+      "retail_disc": "DOUBLE",
+      "coupon_disc": "DOUBLE",
+      "coupon_match_disc": "DOUBLE",
+      "week": "INTEGER",
+      "transaction_timestamp": "TIMESTAMP_NS",
+      "observation_date": "DATE",
+      "negative_quantity_or_value": "BOOLEAN"
+    }
+  },
+  "journey_day": {
+    "rows": 126824,
+    "columns": 8,
+    "bytes": 1037881,
+    "missing": {
+      "household_id": 0,
+      "period": 0,
+      "retailer_sales_value": 0,
+      "quantity": 0,
+      "lines": 0,
+      "priced_lines": 0,
+      "baskets": 0,
+      "coverage_basis": 0
+    },
+    "types": {
+      "household_id": "VARCHAR",
+      "period": "DATE",
+      "retailer_sales_value": "DOUBLE",
+      "quantity": "DOUBLE",
+      "lines": "BIGINT",
+      "priced_lines": "BIGINT",
+      "baskets": "BIGINT",
+      "coverage_basis": "VARCHAR"
+    }
+  },
+  "journey_week": {
+    "rows": 69629,
+    "columns": 8,
+    "bytes": 622586,
+    "missing": {
+      "household_id": 0,
+      "period": 0,
+      "retailer_sales_value": 0,
+      "quantity": 0,
+      "lines": 0,
+      "priced_lines": 0,
+      "baskets": 0,
+      "coverage_basis": 0
+    },
+    "types": {
+      "household_id": "VARCHAR",
+      "period": "DATE",
+      "retailer_sales_value": "DOUBLE",
+      "quantity": "DOUBLE",
+      "lines": "BIGINT",
+      "priced_lines": "BIGINT",
+      "baskets": "BIGINT",
+      "coverage_basis": "VARCHAR"
+    }
+  },
+  "journey_month": {
+    "rows": 24449,
+    "columns": 8,
+    "bytes": 269817,
+    "missing": {
+      "household_id": 0,
+      "period": 0,
+      "retailer_sales_value": 0,
+      "quantity": 0,
+      "lines": 0,
+      "priced_lines": 0,
+      "baskets": 0,
+      "coverage_basis": 0
+    },
+    "types": {
+      "household_id": "VARCHAR",
+      "period": "DATE",
+      "retailer_sales_value": "DOUBLE",
+      "quantity": "DOUBLE",
+      "lines": "BIGINT",
+      "priced_lines": "BIGINT",
+      "baskets": "BIGINT",
+      "coverage_basis": "VARCHAR"
+    }
+  },
+  "wfp_prices": {
+    "rows": 216151,
+    "columns": 16,
+    "bytes": 910957,
+    "missing": {
+      "admin1": 775,
+      "admin2": 775,
+      "market_id": 0,
+      "latitude": 775,
+      "longitude": 775,
+      "category": 0,
+      "commodity_id": 0,
+      "priceflag": 0,
+      "pricetype": 0,
+      "currency": 0,
+      "usdprice": 0,
+      "observation_date": 0,
+      "market": 0,
+      "commodity": 0,
+      "unit": 0,
+      "price": 0
+    },
+    "types": {
+      "admin1": "VARCHAR",
+      "admin2": "VARCHAR",
+      "market_id": "VARCHAR",
+      "latitude": "VARCHAR",
+      "longitude": "VARCHAR",
+      "category": "VARCHAR",
+      "commodity_id": "VARCHAR",
+      "priceflag": "VARCHAR",
+      "pricetype": "VARCHAR",
+      "currency": "VARCHAR",
+      "usdprice": "VARCHAR",
+      "observation_date": "DATE",
+      "market": "VARCHAR",
+      "commodity": "VARCHAR",
+      "unit": "VARCHAR",
+      "price": "DOUBLE"
+    }
+  },
+  "wfp_monthly": {
+    "rows": 216151,
+    "columns": 8,
+    "bytes": 943211,
+    "missing": {
+      "period": 0,
+      "market_id": 0,
+      "commodity_id": 0,
+      "unit": 0,
+      "pricetype": 0,
+      "currency": 0,
+      "mean_reported_price": 0,
+      "quotes": 0
+    },
+    "types": {
+      "period": "DATE",
+      "market_id": "VARCHAR",
+      "commodity_id": "VARCHAR",
+      "unit": "VARCHAR",
+      "pricetype": "VARCHAR",
+      "currency": "VARCHAR",
+      "mean_reported_price": "DOUBLE",
+      "quotes": "BIGINT"
+    }
+  },
+  "wfp_regional_monthly": {
+    "rows": 91106,
+    "columns": 9,
+    "bytes": 449703,
+    "missing": {
+      "period": 0,
+      "admin1": 775,
+      "commodity_id": 0,
+      "unit": 0,
+      "pricetype": 0,
+      "currency": 0,
+      "median_reported_quote": 0,
+      "quotes": 0,
+      "markets": 0
+    },
+    "types": {
+      "period": "DATE",
+      "admin1": "VARCHAR",
+      "commodity_id": "VARCHAR",
+      "unit": "VARCHAR",
+      "pricetype": "VARCHAR",
+      "currency": "VARCHAR",
+      "median_reported_quote": "DOUBLE",
+      "quotes": "BIGINT",
+      "markets": "BIGINT"
+    }
+  },
+  "elapsed_seconds": 9.11
+}

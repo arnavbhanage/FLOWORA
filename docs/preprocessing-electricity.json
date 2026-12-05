@@ -1,0 +1,387 @@
+{
+  "london_daily": {
+    "rows": 3510433,
+    "columns": 18,
+    "bytes": 42144965,
+    "missing": {
+      "meter_id": 0,
+      "day": 0,
+      "observed_kwh": 30,
+      "valid_slots": 0,
+      "recorded_wall_slots": 0,
+      "conflicting_slots": 0,
+      "blank_slots": 0,
+      "invalid_slots": 0,
+      "excess_identical_rows": 0,
+      "expected_intervals": 0,
+      "ambiguous_clock_day": 0,
+      "absent_intervals": 10714,
+      "complete_day": 0,
+      "daily_kwh": 63829,
+      "temperature_2m_mean (\u00b0C)": 0,
+      "temperature_2m_min (\u00b0C)": 0,
+      "temperature_2m_max (\u00b0C)": 0,
+      "precipitation_sum (mm)": 0
+    },
+    "types": {
+      "meter_id": "VARCHAR",
+      "day": "DATE",
+      "observed_kwh": "DOUBLE",
+      "valid_slots": "BIGINT",
+      "recorded_wall_slots": "BIGINT",
+      "conflicting_slots": "BIGINT",
+      "blank_slots": "BIGINT",
+      "invalid_slots": "BIGINT",
+      "excess_identical_rows": "DOUBLE",
+      "expected_intervals": "INTEGER",
+      "ambiguous_clock_day": "BOOLEAN",
+      "absent_intervals": "BIGINT",
+      "complete_day": "BOOLEAN",
+      "daily_kwh": "DOUBLE",
+      "temperature_2m_mean (\u00b0C)": "DOUBLE",
+      "temperature_2m_min (\u00b0C)": "DOUBLE",
+      "temperature_2m_max (\u00b0C)": "DOUBLE",
+      "precipitation_sum (mm)": "DOUBLE"
+    }
+  },
+  "london_week": {
+    "rows": 505290,
+    "columns": 9,
+    "bytes": 5834241,
+    "missing": {
+      "meter_id": 0,
+      "period": 0,
+      "observed_kwh": 21,
+      "valid_slots": 0,
+      "expected_intervals_on_recorded_days": 0,
+      "recorded_days": 0,
+      "complete_days": 0,
+      "expected_days": 0,
+      "period_kwh": 55214
+    },
+    "types": {
+      "meter_id": "VARCHAR",
+      "period": "DATE",
+      "observed_kwh": "DOUBLE",
+      "valid_slots": "DOUBLE",
+      "expected_intervals_on_recorded_days": "DOUBLE",
+      "recorded_days": "BIGINT",
+      "complete_days": "BIGINT",
+      "expected_days": "BIGINT",
+      "period_kwh": "DOUBLE"
+    }
+  },
+  "london_month": {
+    "rows": 118478,
+    "columns": 9,
+    "bytes": 1476719,
+    "missing": {
+      "meter_id": 0,
+      "period": 0,
+      "observed_kwh": 14,
+      "valid_slots": 0,
+      "expected_intervals_on_recorded_days": 0,
+      "recorded_days": 0,
+      "complete_days": 0,
+      "expected_days": 0,
+      "period_kwh": 46675
+    },
+    "types": {
+      "meter_id": "VARCHAR",
+      "period": "DATE",
+      "observed_kwh": "DOUBLE",
+      "valid_slots": "DOUBLE",
+      "expected_intervals_on_recorded_days": "DOUBLE",
+      "recorded_days": "BIGINT",
+      "complete_days": "BIGINT",
+      "expected_days": "BIGINT",
+      "period_kwh": "DOUBLE"
+    }
+  },
+  "london_quality": {
+    "meters": 5566,
+    "first_day": "2011-11-23 00:00:00",
+    "last_day": "2014-02-28 00:00:00",
+    "sum(blank_slots)": 5560.0,
+    "sum(absent_intervals)": 688924.0,
+    "sum(conflicting_slots)": 0.0,
+    "sum(invalid_slots)": 0.0,
+    "sum(excess_identical_rows)": 115453.0
+  },
+  "mathura_daily": {
+    "rows": 16491,
+    "columns": 18,
+    "bytes": 189325,
+    "missing": {
+      "meter_id": 0,
+      "day": 0,
+      "observed_kwh": 0,
+      "valid_slots": 0,
+      "recorded_wall_slots": 0,
+      "conflicting_slots": 0,
+      "blank_slots": 0,
+      "invalid_slots": 0,
+      "excess_identical_rows": 0,
+      "expected_intervals": 0,
+      "ambiguous_clock_day": 0,
+      "absent_intervals": 0,
+      "complete_day": 0,
+      "daily_kwh": 109,
+      "temperature_2m_mean (\u00b0C)": 0,
+      "temperature_2m_min (\u00b0C)": 0,
+      "temperature_2m_max (\u00b0C)": 0,
+      "precipitation_sum (mm)": 0
+    },
+    "types": {
+      "meter_id": "VARCHAR",
+      "day": "DATE",
+      "observed_kwh": "DOUBLE",
+      "valid_slots": "BIGINT",
+      "recorded_wall_slots": "BIGINT",
+      "conflicting_slots": "BIGINT",
+      "blank_slots": "BIGINT",
+      "invalid_slots": "BIGINT",
+      "excess_identical_rows": "DOUBLE",
+      "expected_intervals": "INTEGER",
+      "ambiguous_clock_day": "BOOLEAN",
+      "absent_intervals": "BIGINT",
+      "complete_day": "BOOLEAN",
+      "daily_kwh": "DOUBLE",
+      "temperature_2m_mean (\u00b0C)": "DOUBLE",
+      "temperature_2m_min (\u00b0C)": "DOUBLE",
+      "temperature_2m_max (\u00b0C)": "DOUBLE",
+      "precipitation_sum (mm)": "DOUBLE"
+    }
+  },
+  "mathura_week": {
+    "rows": 3170,
+    "columns": 9,
+    "bytes": 35728,
+    "missing": {
+      "meter_id": 0,
+      "period": 0,
+      "observed_kwh": 0,
+      "valid_slots": 0,
+      "expected_intervals_on_recorded_days": 0,
+      "recorded_days": 0,
+      "complete_days": 0,
+      "expected_days": 0,
+      "period_kwh": 1837
+    },
+    "types": {
+      "meter_id": "VARCHAR",
+      "period": "DATE",
+      "observed_kwh": "DOUBLE",
+      "valid_slots": "DOUBLE",
+      "expected_intervals_on_recorded_days": "DOUBLE",
+      "recorded_days": "BIGINT",
+      "complete_days": "BIGINT",
+      "expected_days": "BIGINT",
+      "period_kwh": "DOUBLE"
+    }
+  },
+  "mathura_month": {
+    "rows": 807,
+    "columns": 9,
+    "bytes": 12112,
+    "missing": {
+      "meter_id": 0,
+      "period": 0,
+      "observed_kwh": 0,
+      "valid_slots": 0,
+      "expected_intervals_on_recorded_days": 0,
+      "recorded_days": 0,
+      "complete_days": 0,
+      "expected_days": 0,
+      "period_kwh": 701
+    },
+    "types": {
+      "meter_id": "VARCHAR",
+      "period": "DATE",
+      "observed_kwh": "DOUBLE",
+      "valid_slots": "DOUBLE",
+      "expected_intervals_on_recorded_days": "DOUBLE",
+      "recorded_days": "BIGINT",
+      "complete_days": "BIGINT",
+      "expected_days": "BIGINT",
+      "period_kwh": "DOUBLE"
+    }
+  },
+  "mathura_quality": {
+    "meters": 38,
+    "first_day": "2019-05-01 00:00:00",
+    "last_day": "2021-02-20 00:00:00",
+    "sum(blank_slots)": 0.0,
+    "sum(absent_intervals)": 16886.0,
+    "sum(conflicting_slots)": 0.0,
+    "sum(invalid_slots)": 0.0,
+    "sum(excess_identical_rows)": 0.0
+  },
+  "bareilly_daily": {
+    "rows": 28119,
+    "columns": 18,
+    "bytes": 327774,
+    "missing": {
+      "meter_id": 0,
+      "day": 0,
+      "observed_kwh": 0,
+      "valid_slots": 0,
+      "recorded_wall_slots": 0,
+      "conflicting_slots": 0,
+      "blank_slots": 0,
+      "invalid_slots": 0,
+      "excess_identical_rows": 0,
+      "expected_intervals": 0,
+      "ambiguous_clock_day": 0,
+      "absent_intervals": 0,
+      "complete_day": 0,
+      "daily_kwh": 6,
+      "temperature_2m_mean (\u00b0C)": 0,
+      "temperature_2m_min (\u00b0C)": 0,
+      "temperature_2m_max (\u00b0C)": 0,
+      "precipitation_sum (mm)": 0
+    },
+    "types": {
+      "meter_id": "VARCHAR",
+      "day": "DATE",
+      "observed_kwh": "DOUBLE",
+      "valid_slots": "BIGINT",
+      "recorded_wall_slots": "BIGINT",
+      "conflicting_slots": "BIGINT",
+      "blank_slots": "BIGINT",
+      "invalid_slots": "BIGINT",
+      "excess_identical_rows": "DOUBLE",
+      "expected_intervals": "INTEGER",
+      "ambiguous_clock_day": "BOOLEAN",
+      "absent_intervals": "BIGINT",
+      "complete_day": "BOOLEAN",
+      "daily_kwh": "DOUBLE",
+      "temperature_2m_mean (\u00b0C)": "DOUBLE",
+      "temperature_2m_min (\u00b0C)": "DOUBLE",
+      "temperature_2m_max (\u00b0C)": "DOUBLE",
+      "precipitation_sum (mm)": "DOUBLE"
+    }
+  },
+  "bareilly_week": {
+    "rows": 4445,
+    "columns": 9,
+    "bytes": 53177,
+    "missing": {
+      "meter_id": 0,
+      "period": 0,
+      "observed_kwh": 0,
+      "valid_slots": 0,
+      "expected_intervals_on_recorded_days": 0,
+      "recorded_days": 0,
+      "complete_days": 0,
+      "expected_days": 0,
+      "period_kwh": 1390
+    },
+    "types": {
+      "meter_id": "VARCHAR",
+      "period": "DATE",
+      "observed_kwh": "DOUBLE",
+      "valid_slots": "DOUBLE",
+      "expected_intervals_on_recorded_days": "DOUBLE",
+      "recorded_days": "BIGINT",
+      "complete_days": "BIGINT",
+      "expected_days": "BIGINT",
+      "period_kwh": "DOUBLE"
+    }
+  },
+  "bareilly_month": {
+    "rows": 1071,
+    "columns": 9,
+    "bytes": 15177,
+    "missing": {
+      "meter_id": 0,
+      "period": 0,
+      "observed_kwh": 0,
+      "valid_slots": 0,
+      "expected_intervals_on_recorded_days": 0,
+      "recorded_days": 0,
+      "complete_days": 0,
+      "expected_days": 0,
+      "period_kwh": 702
+    },
+    "types": {
+      "meter_id": "VARCHAR",
+      "period": "DATE",
+      "observed_kwh": "DOUBLE",
+      "valid_slots": "DOUBLE",
+      "expected_intervals_on_recorded_days": "DOUBLE",
+      "recorded_days": "BIGINT",
+      "complete_days": "BIGINT",
+      "expected_days": "BIGINT",
+      "period_kwh": "DOUBLE"
+    }
+  },
+  "bareilly_quality": {
+    "meters": 46,
+    "first_day": "2019-05-09 00:00:00",
+    "last_day": "2021-10-31 00:00:00",
+    "sum(blank_slots)": 0.0,
+    "sum(absent_intervals)": 1485.0,
+    "sum(conflicting_slots)": 0.0,
+    "sum(invalid_slots)": 0.0,
+    "sum(excess_identical_rows)": 0.0
+  },
+  "bareilly_weather": {
+    "rows": 915,
+    "columns": 5,
+    "bytes": 9445,
+    "missing": {
+      "time": 0,
+      "temperature_2m_mean (\u00b0C)": 0,
+      "temperature_2m_min (\u00b0C)": 0,
+      "temperature_2m_max (\u00b0C)": 0,
+      "precipitation_sum (mm)": 0
+    },
+    "types": {
+      "time": "DATE",
+      "temperature_2m_mean (\u00b0C)": "DOUBLE",
+      "temperature_2m_min (\u00b0C)": "DOUBLE",
+      "temperature_2m_max (\u00b0C)": "DOUBLE",
+      "precipitation_sum (mm)": "DOUBLE"
+    }
+  },
+  "london_weather": {
+    "rows": 851,
+    "columns": 5,
+    "bytes": 9186,
+    "missing": {
+      "time": 0,
+      "temperature_2m_mean (\u00b0C)": 0,
+      "temperature_2m_min (\u00b0C)": 0,
+      "temperature_2m_max (\u00b0C)": 0,
+      "precipitation_sum (mm)": 0
+    },
+    "types": {
+      "time": "DATE",
+      "temperature_2m_mean (\u00b0C)": "DOUBLE",
+      "temperature_2m_min (\u00b0C)": "DOUBLE",
+      "temperature_2m_max (\u00b0C)": "DOUBLE",
+      "precipitation_sum (mm)": "DOUBLE"
+    }
+  },
+  "mathura_weather": {
+    "rows": 915,
+    "columns": 5,
+    "bytes": 9488,
+    "missing": {
+      "time": 0,
+      "temperature_2m_mean (\u00b0C)": 0,
+      "temperature_2m_min (\u00b0C)": 0,
+      "temperature_2m_max (\u00b0C)": 0,
+      "precipitation_sum (mm)": 0
+    },
+    "types": {
+      "time": "DATE",
+      "temperature_2m_mean (\u00b0C)": "DOUBLE",
+      "temperature_2m_min (\u00b0C)": "DOUBLE",
+      "temperature_2m_max (\u00b0C)": "DOUBLE",
+      "precipitation_sum (mm)": "DOUBLE"
+    }
+  },
+  "elapsed_seconds": 159.48
+}

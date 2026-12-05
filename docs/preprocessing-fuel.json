@@ -1,0 +1,201 @@
+{
+  "ppac_daily": {
+    "rows": 27672,
+    "columns": 4,
+    "bytes": 45448,
+    "missing": {
+      "date": 0,
+      "city": 0,
+      "fuel_type": 0,
+      "inr_per_litre": 0
+    },
+    "types": {
+      "date": "DATE",
+      "city": "VARCHAR",
+      "fuel_type": "VARCHAR",
+      "inr_per_litre": "DECIMAL(10,2)"
+    }
+  },
+  "ppac_week": {
+    "rows": 3960,
+    "columns": 7,
+    "bytes": 33154,
+    "missing": {
+      "period": 0,
+      "city": 0,
+      "fuel_type": 0,
+      "average_inr_per_litre": 0,
+      "last_reported_inr_per_litre": 0,
+      "last_observation": 0,
+      "observed_days": 0
+    },
+    "types": {
+      "period": "DATE",
+      "city": "VARCHAR",
+      "fuel_type": "VARCHAR",
+      "average_inr_per_litre": "DOUBLE",
+      "last_reported_inr_per_litre": "DECIMAL(10,2)",
+      "last_observation": "DATE",
+      "observed_days": "BIGINT"
+    }
+  },
+  "ppac_month": {
+    "rows": 920,
+    "columns": 7,
+    "bytes": 10777,
+    "missing": {
+      "period": 0,
+      "city": 0,
+      "fuel_type": 0,
+      "average_inr_per_litre": 0,
+      "last_reported_inr_per_litre": 0,
+      "last_observation": 0,
+      "observed_days": 0
+    },
+    "types": {
+      "period": "DATE",
+      "city": "VARCHAR",
+      "fuel_type": "VARCHAR",
+      "average_inr_per_litre": "DOUBLE",
+      "last_reported_inr_per_litre": "DECIMAL(10,2)",
+      "last_observation": "DATE",
+      "observed_days": "BIGINT"
+    }
+  },
+  "single_vehicle_fillups": {
+    "rows": 205,
+    "columns": 13,
+    "bytes": 9133,
+    "missing": {
+      "Date": 0,
+      "Lag1Date": 0,
+      "NumDaysBetw": 0,
+      "TotalMiles": 0,
+      "NumGallons": 0,
+      "MilesLastFill": 0,
+      "AveMilesGal": 0,
+      "refuelling_date": 0,
+      "litres": 0,
+      "odometer_km": 0,
+      "odometer_decreased": 1,
+      "expenditure": 205,
+      "tank_fill_type": 0
+    },
+    "types": {
+      "Date": "DATE",
+      "Lag1Date": "DATE",
+      "NumDaysBetw": "BIGINT",
+      "TotalMiles": "BIGINT",
+      "NumGallons": "DOUBLE",
+      "MilesLastFill": "DOUBLE",
+      "AveMilesGal": "DOUBLE",
+      "refuelling_date": "DATE",
+      "litres": "DOUBLE",
+      "odometer_km": "DECIMAL(26,6)",
+      "odometer_decreased": "BOOLEAN",
+      "expenditure": "DOUBLE",
+      "tank_fill_type": "VARCHAR"
+    }
+  },
+  "ved_trips": {
+    "rows": 32552,
+    "columns": 14,
+    "bytes": 294504,
+    "missing": {
+      "vehicle_id": 0,
+      "trip_id": 0,
+      "trip_start_day": 0,
+      "powertrain": 4109,
+      "samples": 0,
+      "recorded_fuel_rate": 0,
+      "repeated_offsets_within_file": 0,
+      "negative_fuel_rate": 0,
+      "flagged_speed": 0,
+      "flagged_rpm": 0,
+      "source_file_parts": 0,
+      "first_offset_ms": 0,
+      "last_offset_ms": 0,
+      "fuel_litres": 32552
+    },
+    "types": {
+      "vehicle_id": "BIGINT",
+      "trip_id": "BIGINT",
+      "trip_start_day": "DATE",
+      "powertrain": "VARCHAR",
+      "samples": "DOUBLE",
+      "recorded_fuel_rate": "DOUBLE",
+      "repeated_offsets_within_file": "DOUBLE",
+      "negative_fuel_rate": "DOUBLE",
+      "flagged_speed": "DOUBLE",
+      "flagged_rpm": "DOUBLE",
+      "source_file_parts": "BIGINT",
+      "first_offset_ms": "BIGINT",
+      "last_offset_ms": "BIGINT",
+      "fuel_litres": "DOUBLE"
+    }
+  },
+  "ved_day": {
+    "rows": 24033,
+    "columns": 6,
+    "bytes": 114110,
+    "missing": {
+      "vehicle_id": 0,
+      "period": 0,
+      "observed_trip_starts": 0,
+      "samples": 0,
+      "recorded_fuel_rate": 0,
+      "coverage_basis": 0
+    },
+    "types": {
+      "vehicle_id": "BIGINT",
+      "period": "DATE",
+      "observed_trip_starts": "BIGINT",
+      "samples": "DOUBLE",
+      "recorded_fuel_rate": "DOUBLE",
+      "coverage_basis": "VARCHAR"
+    }
+  },
+  "ved_week": {
+    "rows": 10208,
+    "columns": 6,
+    "bytes": 50962,
+    "missing": {
+      "vehicle_id": 0,
+      "period": 0,
+      "observed_trip_starts": 0,
+      "samples": 0,
+      "recorded_fuel_rate": 0,
+      "coverage_basis": 0
+    },
+    "types": {
+      "vehicle_id": "BIGINT",
+      "period": "DATE",
+      "observed_trip_starts": "BIGINT",
+      "samples": "DOUBLE",
+      "recorded_fuel_rate": "DOUBLE",
+      "coverage_basis": "VARCHAR"
+    }
+  },
+  "ved_month": {
+    "rows": 3389,
+    "columns": 6,
+    "bytes": 19377,
+    "missing": {
+      "vehicle_id": 0,
+      "period": 0,
+      "observed_trip_starts": 0,
+      "samples": 0,
+      "recorded_fuel_rate": 0,
+      "coverage_basis": 0
+    },
+    "types": {
+      "vehicle_id": "BIGINT",
+      "period": "DATE",
+      "observed_trip_starts": "BIGINT",
+      "samples": "DOUBLE",
+      "recorded_fuel_rate": "DOUBLE",
+      "coverage_basis": "VARCHAR"
+    }
+  },
+  "elapsed_seconds": 42.72
+}
