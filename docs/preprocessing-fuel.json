@@ -19,7 +19,7 @@
   "ppac_week": {
     "rows": 3960,
     "columns": 7,
-    "bytes": 33154,
+    "bytes": 33476,
     "missing": {
       "period": 0,
       "city": 0,
@@ -42,7 +42,7 @@
   "ppac_month": {
     "rows": 920,
     "columns": 7,
-    "bytes": 10777,
+    "bytes": 10770,
     "missing": {
       "period": 0,
       "city": 0,
@@ -100,12 +100,12 @@
   "ved_trips": {
     "rows": 32552,
     "columns": 14,
-    "bytes": 294504,
+    "bytes": 293807,
     "missing": {
       "vehicle_id": 0,
       "trip_id": 0,
       "trip_start_day": 0,
-      "powertrain": 4109,
+      "powertrain": 0,
       "samples": 0,
       "recorded_fuel_rate": 0,
       "repeated_offsets_within_file": 0,
@@ -137,7 +137,7 @@
   "ved_day": {
     "rows": 24033,
     "columns": 6,
-    "bytes": 114110,
+    "bytes": 114183,
     "missing": {
       "vehicle_id": 0,
       "period": 0,
@@ -158,7 +158,7 @@
   "ved_week": {
     "rows": 10208,
     "columns": 6,
-    "bytes": 50962,
+    "bytes": 50822,
     "missing": {
       "vehicle_id": 0,
       "period": 0,
@@ -179,7 +179,7 @@
   "ved_month": {
     "rows": 3389,
     "columns": 6,
-    "bytes": 19377,
+    "bytes": 19360,
     "missing": {
       "vehicle_id": 0,
       "period": 0,
@@ -197,5 +197,5 @@
       "coverage_basis": "VARCHAR"
     }
   },
-  "elapsed_seconds": 42.72
+  "elapsed_seconds": 41.6
 }

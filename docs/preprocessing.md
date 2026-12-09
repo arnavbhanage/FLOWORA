@@ -9,7 +9,7 @@ Category arguments rerun selected stages. Outputs go to ignored Parquet files un
 
 ## Electricity
 
-London dates use source wall time and CEEW dates use Indian local time. The energy measure is interval kWh. Repeated identical readings are collapsed. Conflicting values at the same slot remain flagged and do not enter sums. London autumn clock changes can produce legitimate repeated local timestamps, so the pipeline withholds those daily targets without attempting offset reconstruction. Blank values and absent slots on recorded days have different indicators. Weekly and monthly output includes recorded-day counts, which exposes entirely missing days within represented periods. It does not generate rows for wholly absent periods. Daily weather is matched by location and date for retrospective inspection. Contemporaneous observations require forecast-time availability checks before use as features.
+London timestamps are recorded in GMT at the end of each half-hour. For local calendar analysis, subtract 30 minutes, interpret the start as UTC, then convert it to Europe/London before assigning its date. Compute expected coverage from elapsed time between local midnights. This gives 46 half-hours in spring and 50 in autumn, including the two distinct UTC intervals for each repeated local half-hour. Group duplicates on the original meter and timestamp. London off-grid timestamps remain counted as diagnostics and cannot replace an expected slot. CEEW continues to use source dates in Indian local time. Conflicting readings are flagged and do not enter observed sums. Incomplete days keep their observed subtotal and have no daily target. Weekly and monthly output tracks absent days within represented periods. See the [London clock investigation](electricity-eda.md) for source documentation and measured checks.
 
 No values were imputed. A future forecasting pipeline can fit slot-level medians on a training window for meters with enough history. A median is less sensitive to genuine spikes than a mean. Short interpolation requires measured readings on both sides, which makes it suitable for retrospective quality checks with a separate flag. Here incomplete targets remain null. Observed partial totals stay available for diagnostics. Tariff schedules stay as reference sources pending a validated effective-date and eligibility model.
 
@@ -23,7 +23,7 @@ Complete Journey keeps recorded quantities, sales and discounts. Signed observat
 
 ## Fuel
 
-PPAC preserves separate daily city-fuel series and summarizes weekly and monthly prices with observed day counts and the last available price. VED trip, daily, weekly and monthly outputs describe observed telemetry only. Vehicle powertrains come from static metadata. Speed, RPM, negative fuel rates and repeated offsets have diagnostic counts. Fuel litres are deferred because sparse measurements and repeated offsets require a defensible integration policy. Fillups converts US gallons to litres and miles to kilometres, checks odometer order and preserves unspecified fill type and cost as unknown.
+PPAC preserves separate daily city-fuel series and summarizes weekly and monthly prices with observed day counts and the last available price. VED trip, daily, weekly and monthly outputs describe observed telemetry only. Vehicle powertrains come from static metadata. The PHEV/EV workbook calls the field EngineType, now mapped to the same field as Vehicle Type in the ICE/HEV workbook. Speed, RPM, negative fuel rates and repeated offsets have diagnostic counts. Fuel litres are deferred because sparse measurements and repeated offsets require a defensible integration policy. Fillups converts US gallons to litres and miles to kilometres, checks odometer order and preserves unspecified fill type and cost as unknown.
 
 ## Validation and limitations
 
@@ -33,7 +33,7 @@ The focused tests cover genuine zero values, missing readings, repeated rows, co
 
 | Output | Rows | Notes |
 |---|---:|---|
-| London daily | 3,510,433 | 3,446,604 complete meter-days, 5,560 blank slots, 688,924 absent slots on recorded days with resolved coverage, 115,453 excess identical rows. |
+| London daily | 3,503,190 | 3,465,851 complete meter-days, 5,560 blank slots, 349,905 absent slots on recorded days, 115,453 excess identical rows. |
 | Mathura daily | 16,491 | 16,382 complete meter-days, 16,886 absent slots on recorded days. |
 | Bareilly daily | 28,119 | 28,113 complete meter-days, 1,485 absent slots on recorded days. |
 | HDB approvals | 218,650 | Repeated public rows preserved and flagged. |
@@ -43,4 +43,4 @@ The focused tests cover genuine zero values, missing readings, repeated rows, co
 | PPAC daily | 27,672 | Unique city, fuel and date observations. |
 | VED trips | 32,552 | Observed trip starts, with fuel litres left null. |
 
-No conflicting meter slots or invalid numeric readings were found in the processed electricity aggregation. London autumn days carry an explicit ambiguity flag. The full electricity run took 159.48 seconds. A Windows process check sampled a peak working set of 2,149,457,920 bytes while that process was active. Final per-category peak memory was not measured.
+The rebuilt London outputs preserve 35,539,823.306386 kWh in observed subtotals. There are 5,560 off-grid timestamp keys. The measured full electricity run took 189.36 seconds. Peak process memory was not measured. The preprocessing JSON includes raw transition-date counts and local-date aggregate diagnostics are available from the EDA script.

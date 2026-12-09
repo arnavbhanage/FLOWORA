@@ -4,7 +4,10 @@ from flowora.data_engine.preprocess import publish
 
 
 def summarize(db, raw, out, report):
-    static = pd.concat([pd.read_excel(p) for p in sorted(raw.glob('VED_Static*.xlsx'))])
+    static = pd.concat([
+        pd.read_excel(p).rename(columns={'EngineType': 'Vehicle Type'})
+        for p in sorted(raw.glob('VED_Static*.xlsx'))
+    ])
     static = static[['VehId','Vehicle Type']].drop_duplicates()
     if static.VehId.duplicated().any():
         raise ValueError('Conflicting static vehicle labels')

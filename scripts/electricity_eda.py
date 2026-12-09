@@ -49,7 +49,11 @@ def explore(city, db):
          count(*) filter(where not complete_day) incomplete, sum(blank_slots) blank_slots,
          sum(conflicting_slots) conflicts, sum(invalid_slots) invalid_slots,
          sum(excess_identical_rows) extra_rows, sum(ambiguous_clock_day::int) ambiguous,
+         sum(off_grid_slots) off_grid_slots, sum(observed_kwh) observed_kwh,
          count(*) filter(where "temperature_2m_mean (°C)" is null) missing_temp from daily""")
+    save("local_clock_days", """select day,expected_intervals,count(*) recorded_meters,
+        count(daily_kwh) complete_meters from daily where expected_intervals<>48
+        group by all order by day""")
     for freq in ("week", "month"):
         save(freq + "_audit", f"""with recalculated as (
             select meter_id,date_trunc('{freq}', day)::date period,count(*) AS n_days,
@@ -108,19 +112,36 @@ def explore(city, db):
     fig.savefig(folder / "overview.png",dpi=120)
     plt.close(fig)
     # Choose up to 32 meters deterministically; join only complete training days.
-    db.execute("""create or replace temp table eligible as select meter_id,day from history
+    db.execute("""create or replace temp table eligible as select meter_id,day,daily_kwh from history
         where complete_day and meter_id in (select meter_id from history where complete_day group by meter_id
         order by md5(meter_id),meter_id limit 32)""")
     source = str(RAW / "CC_LCL-FullData.csv").replace("'", "''")
     db.execute(f"""create or replace temp view intervals as
-        select LCLid meter_id, cast(DateTime as timestamp) ts,
+        select LCLid meter_id, stdorToU cohort, cast(DateTime as timestamp) ts,
                try_cast("KWH/hh (per half hour)" as double) kwh
         from read_csv('{source}', all_varchar=true, nullstr='Null')""")
-    hourly = save("hourly", """with slots as (select distinct s.meter_id,s.ts,s.kwh from intervals s join eligible e
-        on s.meter_id=e.meter_id and s.ts::date=e.day),
-        hours as (select meter_id,date_trunc('hour',ts) t,sum(kwh) kwh from slots group by all
+    db.execute("""create or replace temp table sample_slots as
+        select distinct s.meter_id,s.cohort,s.ts,s.kwh,e.day,
+            s.ts - interval 30 minute as start_gmt
+        from intervals s join eligible e on s.meter_id=e.meter_id
+          and timezone('Europe/London',timezone('UTC',s.ts-interval 30 minute))::date=e.day""")
+    hourly = save("hourly", """with hours as (
+        select meter_id,date_trunc('hour',start_gmt) hour_gmt,sum(kwh) kwh from sample_slots group by all
         having count(*)=2)
-        select isodow(t) weekday,hour(t) AS hour,avg(kwh) mean_kwh,count(*) meter_hours from hours group by all""")
+        , local_hours as (select timezone('Europe/London',timezone('UTC',hour_gmt)) t,kwh from hours)
+        select isodow(t) weekday,hour(t) AS hour,avg(kwh) mean_kwh,count(*) meter_hours from local_hours group by all""")
+    tariffs = pd.read_excel(RAW / "Tariffs.xlsx", sheet_name=0)
+    tariffs["Tariff"] = tariffs["Tariff"].str.strip()
+    db.register("tariff_schedule", tariffs)
+    save("tariff_rates", """select Tariff,count(*) schedule_slots,
+      case Tariff when 'High' then 67.20 when 'Low' then 3.99 when 'Normal' then 11.76 end pence_per_kwh
+      from tariff_schedule group by Tariff order by Tariff""")
+    save("flat_charge", """with meter_days as (
+        select meter_id,day,sum(kwh) kwh from sample_slots where cohort='Std'
+        and day>=date '2013-01-01' group by all)
+        select count(distinct meter_id) sample_meters,count(*) complete_meter_days,
+        median(kwh) median_daily_kwh, median(kwh)*.14228 median_daily_energy_gbp,
+        quantile_cont(kwh,.9)*.14228 p90_daily_energy_gbp from meter_days""")
     fig, ax = plt.subplots(figsize=(9,3),layout="constrained")
     matrix = hourly.pivot(index="weekday",columns="hour",values="mean_kwh").sort_index()
     im = ax.imshow(matrix,aspect="auto")
@@ -163,7 +184,7 @@ def compare_august(db):
            min(observed_days) min_days,max(observed_days) max_days,
            median(mean_kwh) median_home_mean_kwh
     from homes group by city order by city""").df()
-    result.to_csv(OUT / "august_2013_comparison.csv", index=False)
+    result.to_csv(OUT / "august_2013_local_day_comparison.csv", index=False)
 
 
 if __name__ == "__main__":

@@ -1,4 +1,4 @@
-"""Energy aggregation with missingness and London local-clock diagnostics."""
+"""Energy aggregation with missingness and timezone-aware London calendar days."""
 import tempfile
 from pathlib import Path
 
@@ -17,12 +17,30 @@ def run(db, raw, out):
             TO {literal(partitions)} (FORMAT PARQUET, PARTITION_BY(bucket))
         """)
         daily = []
+        transition_rows = []
         for part in sorted(partitions.iterdir()):
             name = Path(scratch)/(part.name+'.parquet')
             rows = f'SELECT meter_id, ts, raw_kwh FROM read_parquet({literal(part/"*.parquet")})'
             db.execute(f"COPY ({daily_query(rows, 48, True)}) TO {literal(name)} (FORMAT PARQUET)")
+            transition_rows.extend(db.execute(f"""
+                SELECT CAST(ts AS DATE) source_day, count(*) rows,
+                       count(DISTINCT (meter_id, ts)) keys,
+                       count(DISTINCT (meter_id, ts, raw_kwh)) variants,
+                       count(DISTINCT meter_id) meters,
+                       count(*) FILTER (WHERE extract(minute FROM ts) IN (0,30)
+                                             AND date_trunc('minute', ts)=ts) grid_rows
+                FROM ({rows}) WHERE ts::date IN ('2012-03-25','2012-10-28',
+                    '2013-03-31','2013-10-27','2013-03-24','2013-10-20')
+                GROUP BY 1
+            """).fetchall())
             daily.append(name.as_posix())
         aggregate(db, out, report, 'london', f'SELECT * FROM read_parquet({daily!r})', raw/'london_weather.csv')
+        report['london_clock_audit'] = {}
+        for day, *counts in transition_rows:
+            total = report['london_clock_audit'].setdefault(str(day), dict.fromkeys(
+                ('rows', 'keys', 'variants', 'meters', 'grid_rows'), 0))
+            for key, count in zip(total, counts):
+                total[key] += count
     for region, weather in [('mathura','mathura_weather.csv'), ('bareilly','bareilly_weather.csv')]:
         names = [p.as_posix() for p in (raw/'ceew').glob('*.csv')
                  if 'Aggregated' not in p.name and
@@ -35,12 +53,13 @@ def run(db, raw, out):
 
 
 def daily_query(rows, intervals, london):
-    # The London source has naive wall times. Flag autumn ambiguity instead
-    # of assigning offsets or treating ambiguous observations as targets.
-    transition = """month(day) IN (3,10) AND dayofweek(day)=0
-                    AND dayofmonth(day + INTERVAL 7 DAY) < 8"""
-    autumn = transition + ' AND month(day)=10' if london else 'false'
-    expected = f"CASE WHEN {transition} THEN CASE WHEN month(day)=3 THEN 46 ELSE 50 END ELSE {intervals} END" if london else str(intervals)
+    # London stamps the end of a half-hour in GMT year-round. Group by
+    # the local date of its start, but deduplicate in the source time basis.
+    day = """CAST(timezone('Europe/London', timezone('UTC',
+                    ts - INTERVAL 30 MINUTE)) AS DATE)""" if london else "CAST(ts AS DATE)"
+    expected = """date_diff('minute', timezone('Europe/London', day::TIMESTAMP),
+                   timezone('Europe/London', (day+1)::TIMESTAMP)) // 30""" if london else str(intervals)
+    grid = "extract(minute FROM ts) IN (0,30) AND date_trunc('minute', ts)=ts" if london else "true"
     return f"""
         WITH slots AS (
             SELECT meter_id, ts, count(*) records,
@@ -48,19 +67,20 @@ def daily_query(rows, intervals, london):
                    max(try_cast(raw_kwh AS DOUBLE)) reading
             FROM ({rows}) GROUP BY meter_id, ts
         ), days AS (
-            SELECT meter_id, CAST(ts AS DATE) AS "day",
+            SELECT meter_id, {day} AS "day",
                    sum(reading) FILTER (WHERE variants=1 AND isfinite(reading) AND reading>=0) observed_kwh,
                    count(*) FILTER (WHERE variants=1 AND isfinite(reading) AND reading>=0) valid_slots,
                    count(*) recorded_wall_slots,
+                   count(*) FILTER (WHERE NOT ({grid})) off_grid_slots,
                    count(*) FILTER (WHERE variants>1) conflicting_slots,
                    count(*) FILTER (WHERE variants=1 AND reading IS NULL) blank_slots,
                    count(*) FILTER (WHERE variants=1 AND (reading<0 OR NOT isfinite(reading))) invalid_slots,
                    sum(records-variants) excess_identical_rows
             FROM slots GROUP BY ALL
         )
-        SELECT *, {expected} expected_intervals, ({autumn}) ambiguous_clock_day,
-               CASE WHEN NOT ({autumn}) THEN greatest(0, {expected}-recorded_wall_slots) END absent_intervals,
-               NOT ({autumn}) AND valid_slots={expected} AND conflicting_slots=0
+        SELECT *, {expected} expected_intervals, false ambiguous_clock_day,
+               greatest(0, {expected}-(recorded_wall_slots-off_grid_slots)) absent_intervals,
+               valid_slots={expected} AND conflicting_slots=0 AND off_grid_slots=0
                    AND recorded_wall_slots={expected} complete_day
         FROM days
     """
@@ -92,6 +112,8 @@ def aggregate(db, out, report, region, daily, weather):
                sum(blank_slots) blank_slots, sum(absent_intervals) absent_intervals_on_recorded_days,
                sum(conflicting_slots) conflicting_slots, sum(invalid_slots) invalid_slots,
                sum(excess_identical_rows) excess_identical_rows,
+               sum(off_grid_slots) off_grid_slots,
+               sum(observed_kwh) observed_kwh,
                min(observed_kwh) min_daily_subtotal,
                approx_quantile(observed_kwh, 0.5) approximate_median_daily_subtotal,
                approx_quantile(observed_kwh, 0.99) approximate_p99_daily_subtotal,

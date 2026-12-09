@@ -1,23 +1,24 @@
 {
   "london_daily": {
-    "rows": 3510433,
-    "columns": 18,
-    "bytes": 42144965,
+    "rows": 3503190,
+    "columns": 19,
+    "bytes": 42103441,
     "missing": {
       "meter_id": 0,
       "day": 0,
-      "observed_kwh": 30,
+      "observed_kwh": 31,
       "valid_slots": 0,
       "recorded_wall_slots": 0,
+      "off_grid_slots": 0,
       "conflicting_slots": 0,
       "blank_slots": 0,
       "invalid_slots": 0,
       "excess_identical_rows": 0,
       "expected_intervals": 0,
       "ambiguous_clock_day": 0,
-      "absent_intervals": 10714,
+      "absent_intervals": 0,
       "complete_day": 0,
-      "daily_kwh": 63829,
+      "daily_kwh": 37339,
       "temperature_2m_mean (\u00b0C)": 0,
       "temperature_2m_min (\u00b0C)": 0,
       "temperature_2m_max (\u00b0C)": 0,
@@ -29,11 +30,12 @@
       "observed_kwh": "DOUBLE",
       "valid_slots": "BIGINT",
       "recorded_wall_slots": "BIGINT",
+      "off_grid_slots": "BIGINT",
       "conflicting_slots": "BIGINT",
       "blank_slots": "BIGINT",
       "invalid_slots": "BIGINT",
       "excess_identical_rows": "DOUBLE",
-      "expected_intervals": "INTEGER",
+      "expected_intervals": "BIGINT",
       "ambiguous_clock_day": "BOOLEAN",
       "absent_intervals": "BIGINT",
       "complete_day": "BOOLEAN",
@@ -45,19 +47,19 @@
     }
   },
   "london_week": {
-    "rows": 505290,
+    "rows": 505258,
     "columns": 9,
-    "bytes": 5834241,
+    "bytes": 5913390,
     "missing": {
       "meter_id": 0,
       "period": 0,
-      "observed_kwh": 21,
+      "observed_kwh": 22,
       "valid_slots": 0,
       "expected_intervals_on_recorded_days": 0,
       "recorded_days": 0,
       "complete_days": 0,
       "expected_days": 0,
-      "period_kwh": 55214
+      "period_kwh": 38043
     },
     "types": {
       "meter_id": "VARCHAR",
@@ -72,9 +74,9 @@
     }
   },
   "london_month": {
-    "rows": 118478,
+    "rows": 118473,
     "columns": 9,
-    "bytes": 1476719,
+    "bytes": 1573824,
     "missing": {
       "meter_id": 0,
       "period": 0,
@@ -84,7 +86,7 @@
       "recorded_days": 0,
       "complete_days": 0,
       "expected_days": 0,
-      "period_kwh": 46675
+      "period_kwh": 32915
     },
     "types": {
       "meter_id": "VARCHAR",
@@ -100,24 +102,75 @@
   },
   "london_quality": {
     "meters": 5566,
-    "first_day": "2011-11-23 00:00:00",
-    "last_day": "2014-02-28 00:00:00",
-    "sum(blank_slots)": 5560.0,
-    "sum(absent_intervals)": 688924.0,
-    "sum(conflicting_slots)": 0.0,
-    "sum(invalid_slots)": 0.0,
-    "sum(excess_identical_rows)": 115453.0
+    "first_day": "2011-11-23",
+    "last_day": "2014-02-27",
+    "blank_slots": 5560,
+    "absent_intervals_on_recorded_days": 349905,
+    "conflicting_slots": 0,
+    "invalid_slots": 0,
+    "excess_identical_rows": 115453.0,
+    "off_grid_slots": 5560,
+    "observed_kwh": 35539823.306386106,
+    "min_daily_subtotal": 0.0,
+    "approximate_median_daily_subtotal": 7.830365314279164,
+    "approximate_p99_daily_subtotal": 45.94879276821143,
+    "max_daily_subtotal": 331.64000109999995
+  },
+  "london_clock_audit": {
+    "2012-03-25": {
+      "rows": 57022,
+      "keys": 57022,
+      "variants": 57022,
+      "meters": 1189,
+      "grid_rows": 57022
+    },
+    "2012-10-28": {
+      "rows": 264862,
+      "keys": 264862,
+      "variants": 264862,
+      "meters": 5520,
+      "grid_rows": 264862
+    },
+    "2013-03-24": {
+      "rows": 265350,
+      "keys": 259934,
+      "variants": 259934,
+      "meters": 5416,
+      "grid_rows": 265350
+    },
+    "2013-03-31": {
+      "rows": 259340,
+      "keys": 259340,
+      "variants": 259340,
+      "meters": 5410,
+      "grid_rows": 259340
+    },
+    "2013-10-20": {
+      "rows": 248935,
+      "keys": 248935,
+      "variants": 248935,
+      "meters": 5195,
+      "grid_rows": 248935
+    },
+    "2013-10-27": {
+      "rows": 254296,
+      "keys": 249109,
+      "variants": 249109,
+      "meters": 5194,
+      "grid_rows": 254296
+    }
   },
   "mathura_daily": {
     "rows": 16491,
-    "columns": 18,
-    "bytes": 189325,
+    "columns": 19,
+    "bytes": 190335,
     "missing": {
       "meter_id": 0,
       "day": 0,
       "observed_kwh": 0,
       "valid_slots": 0,
       "recorded_wall_slots": 0,
+      "off_grid_slots": 0,
       "conflicting_slots": 0,
       "blank_slots": 0,
       "invalid_slots": 0,
@@ -138,6 +191,7 @@
       "observed_kwh": "DOUBLE",
       "valid_slots": "BIGINT",
       "recorded_wall_slots": "BIGINT",
+      "off_grid_slots": "BIGINT",
       "conflicting_slots": "BIGINT",
       "blank_slots": "BIGINT",
       "invalid_slots": "BIGINT",
@@ -156,7 +210,7 @@
   "mathura_week": {
     "rows": 3170,
     "columns": 9,
-    "bytes": 35728,
+    "bytes": 36179,
     "missing": {
       "meter_id": 0,
       "period": 0,
@@ -183,7 +237,7 @@
   "mathura_month": {
     "rows": 807,
     "columns": 9,
-    "bytes": 12112,
+    "bytes": 12107,
     "missing": {
       "meter_id": 0,
       "period": 0,
@@ -209,24 +263,31 @@
   },
   "mathura_quality": {
     "meters": 38,
-    "first_day": "2019-05-01 00:00:00",
-    "last_day": "2021-02-20 00:00:00",
-    "sum(blank_slots)": 0.0,
-    "sum(absent_intervals)": 16886.0,
-    "sum(conflicting_slots)": 0.0,
-    "sum(invalid_slots)": 0.0,
-    "sum(excess_identical_rows)": 0.0
+    "first_day": "2019-05-01",
+    "last_day": "2021-02-20",
+    "blank_slots": 0,
+    "absent_intervals_on_recorded_days": 16886,
+    "conflicting_slots": 0,
+    "invalid_slots": 0,
+    "excess_identical_rows": 0,
+    "off_grid_slots": 0,
+    "observed_kwh": 134525.79699999996,
+    "min_daily_subtotal": 0.0,
+    "approximate_median_daily_subtotal": 5.345389221135575,
+    "approximate_p99_daily_subtotal": 38.879172588288995,
+    "max_daily_subtotal": 62.12299999999999
   },
   "bareilly_daily": {
     "rows": 28119,
-    "columns": 18,
-    "bytes": 327774,
+    "columns": 19,
+    "bytes": 326263,
     "missing": {
       "meter_id": 0,
       "day": 0,
       "observed_kwh": 0,
       "valid_slots": 0,
       "recorded_wall_slots": 0,
+      "off_grid_slots": 0,
       "conflicting_slots": 0,
       "blank_slots": 0,
       "invalid_slots": 0,
@@ -247,6 +308,7 @@
       "observed_kwh": "DOUBLE",
       "valid_slots": "BIGINT",
       "recorded_wall_slots": "BIGINT",
+      "off_grid_slots": "BIGINT",
       "conflicting_slots": "BIGINT",
       "blank_slots": "BIGINT",
       "invalid_slots": "BIGINT",
@@ -265,7 +327,7 @@
   "bareilly_week": {
     "rows": 4445,
     "columns": 9,
-    "bytes": 53177,
+    "bytes": 52030,
     "missing": {
       "meter_id": 0,
       "period": 0,
@@ -292,7 +354,7 @@
   "bareilly_month": {
     "rows": 1071,
     "columns": 9,
-    "bytes": 15177,
+    "bytes": 14937,
     "missing": {
       "meter_id": 0,
       "period": 0,
@@ -318,13 +380,19 @@
   },
   "bareilly_quality": {
     "meters": 46,
-    "first_day": "2019-05-09 00:00:00",
-    "last_day": "2021-10-31 00:00:00",
-    "sum(blank_slots)": 0.0,
-    "sum(absent_intervals)": 1485.0,
-    "sum(conflicting_slots)": 0.0,
-    "sum(invalid_slots)": 0.0,
-    "sum(excess_identical_rows)": 0.0
+    "first_day": "2019-05-09",
+    "last_day": "2021-10-31",
+    "blank_slots": 0,
+    "absent_intervals_on_recorded_days": 1485,
+    "conflicting_slots": 0,
+    "invalid_slots": 0,
+    "excess_identical_rows": 0,
+    "off_grid_slots": 0,
+    "observed_kwh": 230789.017,
+    "min_daily_subtotal": 0.0,
+    "approximate_median_daily_subtotal": 6.021584085444221,
+    "approximate_p99_daily_subtotal": 35.96524758871908,
+    "max_daily_subtotal": 82.62200000000003
   },
   "bareilly_weather": {
     "rows": 915,
@@ -383,5 +451,5 @@
       "precipitation_sum (mm)": "DOUBLE"
     }
   },
-  "elapsed_seconds": 159.48
+  "elapsed_seconds": 189.36
 }

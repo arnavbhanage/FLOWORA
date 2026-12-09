@@ -2,6 +2,8 @@
 
 Inspected 5 December 2026. At initial acquisition the four raw folders contained **37 original files, 9,113,512,053 bytes**. Four were already present. The [50-city register](rent-coverage.md) identifies the geography, currency, rent basis and observation frequency for every requested city. Eleven cities have only three USD benchmark years. No household-level rent payment ledger was located.
 
+The [Part A EDA report](part-a-eda.md) summarizes the measured relationships and links the four category notebooks.
+
 ## Electricity
 
 The product EDA focuses on Mumbai, London, Delhi and Bengaluru. The [city coverage and comparison](electricity-eda.md) tracks source eligibility and measured results.
