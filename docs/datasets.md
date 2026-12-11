@@ -4,6 +4,16 @@ Inspected 5 December 2026. At initial acquisition the four raw folders contained
 
 The [Part A EDA report](part-a-eda.md) summarizes the measured relationships and links the four category notebooks.
 
+## Part B maintenance datasets
+
+Acquired 11 December 2026. The [Part B report](part-b-eda.md) records the sources, reuse terms, field definitions, cohort counts, missingness and findings. The [download manifest](profiles/part-b-sources.csv) records the exact public URLs, archive members, byte sizes and SHA-256 hashes.
+
+| Category | Original public CSVs | Retained observations | Measurement |
+|---|---|---:|---|
+| Automotive | Cincinnati fleet work orders | 61,552 | Final signed municipal work-order cost at the Light Car Shop |
+| Household | American Housing Survey national household files, 2019, 2021 and 2023 | 22,774 | Occupied owner interviews in seven US metros, including interviews with missing typical-year spending |
+| Appliance | Open Repair Alliance electrical and electronic equipment, July 2026 cutoff | 192,403 | Community repair attempts in 13 domestic appliance classes |
+
 ## Electricity
 
 The product EDA focuses on Mumbai, London, Delhi and Bengaluru. The [city coverage and comparison](electricity-eda.md) tracks source eligibility and measured results.

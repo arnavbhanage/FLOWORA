@@ -1,0 +1,6 @@
+path,url,archive_member,bytes,sha256
+automotive/cincinnati_work_orders.csv,https://data.cincinnati-oh.gov/api/views/2a8x-bxjm/rows.csv?accessType=DOWNLOAD,,144097904,32b75685ee838d17db9eae352059c9346b879844fe298cd6c7e82e82527b60ce
+appliance/OpenRepairData_v0.3_aggregate_202607_eee.csv,https://media.githubusercontent.com/media/openrepair/data/d1b2ab5a7b05c96645f5d4afec7951fc912639e1/OpenRepairData_v0.3_aggregate_202607_eee.csv,,80391622,c1362071b53405619e1fa89f8a0b6d0c6ebdfec71b6002e3458223654a29a157
+household/ahs_2019/household.csv,https://www2.census.gov/programs-surveys/ahs/2019/AHS%202019%20National%20PUF%20v1.1%20CSV.zip,household.csv,439212414,b55d4468b8d1c364fb0a33eadff691d8219a3fa7b17a5e7c78f5875755ce319d
+household/ahs_2021/household.csv,https://www2.census.gov/programs-surveys/ahs/2021/AHS%202021%20National%20PUF%20v1.0%20CSV.zip,household.csv,444306786,a5d843a33f06e4af4d52b78bfd528853f2b4525236ffdf309939e4eedde50c69
+household/ahs_2023/household.csv,https://www2.census.gov/programs-surveys/ahs/2023/AHS%202023%20National%20PUF%20v1.1%20CSV.zip,household.csv,410231472,ea2ee307fa14b2723aab9453f89fe4c0cf803a839214fb5b36a74e07c770b9db
