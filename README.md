@@ -2,7 +2,7 @@
 
 **Context-aware personal financial intelligence and predictive liquidity management**
 
-> Status: Dataset acquisition completed for Part A (reported); electricity data exploration and preprocessing are next. Other capabilities described below are planned, not implemented.
+> Part A data preparation is ready for review. See the [EDA findings](docs/part-a-eda.md) and the [feature datasets and split protocol](docs/part-a-features.md).
 
 ## Overview
 

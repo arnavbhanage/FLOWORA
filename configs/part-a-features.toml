@@ -1,0 +1,41 @@
+# Period starts. A target must end before or on its partition boundary.
+[london_monthly_kwh]
+category = "electricity"
+validation_start = 2013-09-01
+test_start = 2013-12-01
+
+[ons_monthly_rent]
+category = "rent"
+validation_start = 2025-05-01
+test_start = 2025-11-01
+
+[zillow_monthly_asking]
+category = "rent"
+validation_start = 2025-05-01
+test_start = 2025-11-01
+
+[greix_monthly_asking_per_m2]
+category = "rent"
+validation_start = 2025-05-01
+test_start = 2025-11-01
+
+[hdb_monthly_approved_rent]
+category = "rent"
+validation_start = 2025-05-01
+test_start = 2025-11-01
+
+[journey_weekly_sales]
+category = "groceries"
+validation_start = 2017-10-02
+validation_end = 2017-12-01
+test_start = 2017-12-04
+
+[wfp_monthly_retail_price]
+category = "groceries"
+validation_start = 2025-07-01
+test_start = 2026-01-01
+
+[ppac_daily_price]
+category = "fuel"
+validation_start = 2025-07-01
+test_start = 2026-01-01
